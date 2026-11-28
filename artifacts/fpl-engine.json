@@ -1,6 +1,21 @@
 {
-  "generated_at": "2026-11-28T17:36:54.196Z",
+  "generated_at": "2026-11-28T23:44:19.649Z",
   "captaincy": [
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "status": "a",
+      "next_fixture": {
+        "gw": 12,
+        "opponent": "IPS",
+        "venue": "A",
+        "difficulty": 2,
+        "kickoff": "2026-11-28T17:30:00Z"
+      },
+      "score": 6.27,
+      "risk": "LOW",
+      "rank": 1
+    },
     {
       "id": 79,
       "name": "Evanilson",
@@ -13,21 +28,6 @@
         "kickoff": "2026-11-29T14:05:00Z"
       },
       "score": 6.18,
-      "risk": "LOW",
-      "rank": 1
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "status": "a",
-      "next_fixture": {
-        "gw": 12,
-        "opponent": "IPS",
-        "venue": "A",
-        "difficulty": 2,
-        "kickoff": "2026-11-28T17:30:00Z"
-      },
-      "score": 6.07,
       "risk": "LOW",
       "rank": 2
     },
@@ -165,6 +165,21 @@
           "Affengruber"
         ],
         "in": [
+          "Ajer"
+        ],
+        "projected_edge": 2.11,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
           "Vuskovic"
         ],
         "projected_edge": 2.07,
@@ -207,12 +222,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Mendy"
         ],
         "in": [
           "Ajer"
         ],
-        "projected_edge": 1.84,
+        "projected_edge": 1.83,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -282,21 +297,6 @@
       {
         "transfers": 1,
         "out": [
-          "Mendy"
-        ],
-        "in": [
-          "Ajer"
-        ],
-        "projected_edge": 1.56,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
           "Affengruber"
         ],
         "in": [
@@ -312,10 +312,10 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Mbeumo"
         ],
         "in": [
-          "Konsa"
+          "Manzambi"
         ],
         "projected_edge": 1.47,
         "affordable": "UNKNOWN",
@@ -330,9 +330,9 @@
           "Affengruber"
         ],
         "in": [
-          "Van den Berg"
+          "Konsa"
         ],
-        "projected_edge": 1.42,
+        "projected_edge": 1.47,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
