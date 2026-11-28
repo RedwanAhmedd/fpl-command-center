@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:41:25.999Z",
+  "generated_at": "2026-11-28T16:50:32.168Z",
   "captaincy": [
     {
       "id": 166,
@@ -90,6 +90,21 @@
           "Forster"
         ],
         "in": [
+          "Trafford"
+        ],
+        "projected_edge": 4.18,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Forster"
+        ],
+        "in": [
           "Tzolakis"
         ],
         "projected_edge": 3.69,
@@ -105,9 +120,9 @@
           "Forster"
         ],
         "in": [
-          "Trafford"
+          "Kelleher"
         ],
-        "projected_edge": 3.62,
+        "projected_edge": 3.58,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -132,21 +147,6 @@
       {
         "transfers": 1,
         "out": [
-          "Forster"
-        ],
-        "in": [
-          "Raya"
-        ],
-        "projected_edge": 2.5,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "Shoulder injury - 75% chance of playing"
-      },
-      {
-        "transfers": 1,
-        "out": [
           "Affengruber"
         ],
         "in": [
@@ -167,7 +167,7 @@
         "in": [
           "Wirtz"
         ],
-        "projected_edge": 2.31,
+        "projected_edge": 2.25,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -222,6 +222,21 @@
       {
         "transfers": 1,
         "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Ajer"
+        ],
+        "projected_edge": 1.84,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
           "Mendy"
         ],
         "in": [
@@ -237,12 +252,12 @@
       {
         "transfers": 1,
         "out": [
-          "Mbeumo"
+          "Affengruber"
         ],
         "in": [
-          "Gibbs-White"
+          "Justin"
         ],
-        "projected_edge": 1.62,
+        "projected_edge": 1.64,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -258,6 +273,36 @@
           "Hill"
         ],
         "projected_edge": 1.62,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Mbeumo"
+        ],
+        "in": [
+          "Gibbs-White"
+        ],
+        "projected_edge": 1.56,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Mendy"
+        ],
+        "in": [
+          "Ajer"
+        ],
+        "projected_edge": 1.56,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -297,12 +342,12 @@
       {
         "transfers": 1,
         "out": [
-          "Mbeumo"
+          "Affengruber"
         ],
         "in": [
-          "E.Le Fée"
+          "Van den Berg"
         ],
-        "projected_edge": 1.43,
+        "projected_edge": 1.42,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -312,10 +357,10 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Mbeumo"
         ],
         "in": [
-          "Bogle"
+          "E.Le Fée"
         ],
         "projected_edge": 1.37,
         "affordable": "UNKNOWN",
@@ -330,54 +375,9 @@
           "Mendy"
         ],
         "in": [
-          "Hill"
+          "Justin"
         ],
-        "projected_edge": 1.34,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Palmer"
-        ],
-        "in": [
-          "Gibbs-White"
-        ],
-        "projected_edge": 1.33,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Calafiori"
-        ],
-        "in": [
-          "Van Hecke"
-        ],
-        "projected_edge": 1.26,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Haaland"
-        ],
-        "in": [
-          "Barry"
-        ],
-        "projected_edge": 1.26,
+        "projected_edge": 1.36,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
