@@ -1,4 +1,4 @@
-import { writeFile, mkdir } from "node:fs/promises";
+import { writeFile, mkdir, readFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 
@@ -20,20 +20,21 @@ export function parseDeadline(payload, now = new Date()) {
   };
 }
 
-export async function fetchDeadline(fetchImpl = fetch, now = new Date()) {
+export async function fetchDeadline(fetchImpl = fetch, now = null, sleep = ms => new Promise(r => setTimeout(r, ms))) {
   const url="https://fantasy.premierleague.com/api/bootstrap-static/";
   let error;
-  for (let attempt=0;attempt<3;attempt++) {
+  for (let attempt=0;attempt<5;attempt++) {
     try {
       const response=await fetchImpl(url,{signal:AbortSignal.timeout(12000),headers:{"Accept":"application/json","User-Agent":"FPL-Command-Center/1.0"}});
       if (!response.ok) throw new Error("HTTP "+response.status);
-      return parseDeadline(await response.json(),now);
+      const payload = await response.json();
+      return parseDeadline(payload, now ?? new Date());
     } catch(e) {
       error=e;
-      if(attempt<2) await new Promise(r=>setTimeout(r,1000*(attempt+1)));
+      if(attempt<4) await sleep([5000, 15000, 30000, 60000][attempt]);
     }
   }
-  throw new Error("Official FPL deadline fetch failed after 3 attempts: "+String(error));
+  throw new Error("Official FPL deadline fetch failed after 5 attempts: "+String(error));
 }
 
 async function main() {
@@ -45,7 +46,14 @@ async function main() {
     console.log(JSON.stringify(result));
   } catch(error) {
     const failed={source:"https://fantasy.premierleague.com/api/bootstrap-static/",entry_id:1169933,fetched_at_utc:new Date().toISOString(),status:"unverified",error:String(error)};
-    await writeFile(out,JSON.stringify(failed,null,2)+"\n");
+    let previous;
+    try { previous = JSON.parse(await readFile(out, "utf8")); } catch {}
+    // Retain the last verified observation, never refresh its timestamp on failure.
+    if (previous?.status === "verified_official" && previous.entry_id === 1169933 && Number.isFinite(Date.parse(previous.fetched_at_utc)) && Date.parse(previous.fetched_at_utc) <= Date.now() && Date.parse(previous.deadline_utc) > Date.now()) {
+      await writeFile(out, JSON.stringify({...previous, last_attempt: failed}, null, 2)+"\n");
+    } else {
+      await writeFile(out,JSON.stringify(failed,null,2)+"\n");
+    }
     console.error(error);
     process.exitCode=1;
   }
