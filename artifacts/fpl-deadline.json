@@ -1,7 +1,10 @@
 {
   "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
   "entry_id": 1169933,
-  "fetched_at_utc": "2026-11-29T00:31:48.227Z",
-  "status": "unverified",
-  "error": "Error: Official FPL deadline fetch failed after 3 attempts: Error: HTTP 403"
+  "fetched_at_utc": "2026-11-29T01:59:53.465Z",
+  "gameweek": 13,
+  "deadline_utc": "2026-12-01T18:30:00.000Z",
+  "deadline_asia_dhaka": "2026-12-02, 00:30",
+  "minutes_until_deadline": 3870,
+  "status": "verified_official"
 }
