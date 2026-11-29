@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T23:44:19.649Z",
+  "generated_at": "2026-11-29T07:36:53.518Z",
   "captaincy": [
     {
       "id": 166,
@@ -312,10 +312,10 @@
       {
         "transfers": 1,
         "out": [
-          "Mbeumo"
+          "Affengruber"
         ],
         "in": [
-          "Manzambi"
+          "Konsa"
         ],
         "projected_edge": 1.47,
         "affordable": "UNKNOWN",
@@ -327,12 +327,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Mbeumo"
         ],
         "in": [
-          "Konsa"
+          "Manzambi"
         ],
-        "projected_edge": 1.47,
+        "projected_edge": 1.46,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
