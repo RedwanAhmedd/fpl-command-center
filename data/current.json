@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 678,
-    "overall_rank": 1575566,
+    "overall_rank": 1575565,
     "last_gw_points": 16,
-    "last_gw_rank": 3022757
+    "last_gw_rank": 3022751
   },
   "gameweek": {
     "id": 12,
@@ -25,9 +25,9 @@
   "gw_stats": {
     "points": 16,
     "total_points": 678,
-    "overall_rank": 1573465,
-    "rank": 2999648,
-    "rank_sort": 3007458,
+    "overall_rank": 1575565,
+    "rank": 3022757,
+    "rank_sort": 3030470,
     "event_transfers": 2,
     "event_transfers_cost": 0,
     "points_on_bench": 1,
@@ -82,7 +82,7 @@
       "xg": "0.72",
       "xa": "0.26",
       "xgi": "0.98",
-      "selected_by_percent": "9.2"
+      "selected_by_percent": "9.3"
     },
     {
       "id": 115,
@@ -162,7 +162,7 @@
       "xg": "2.58",
       "xa": "1.28",
       "xgi": "3.86",
-      "selected_by_percent": "25.2"
+      "selected_by_percent": "25.1"
     },
     {
       "id": 40,
@@ -219,9 +219,9 @@
       "minutes": 876,
       "total_points": 58,
       "form": "6.0",
-      "xg": "3.84",
+      "xg": "3.87",
       "xa": "1.15",
-      "xgi": "4.99",
+      "xgi": "5.02",
       "selected_by_percent": "37.3"
     },
     {
@@ -530,9 +530,9 @@
       "event": 12,
       "points": 16,
       "total_points": 678,
-      "rank": 2999648,
-      "rank_sort": 3007458,
-      "overall_rank": 1573465,
+      "rank": 3022757,
+      "rank_sort": 3030470,
+      "overall_rank": 1575565,
       "percentile_rank": 30,
       "overall_rank_percentage": "14",
       "bank": 1,
@@ -1971,12 +1971,12 @@
               "element": 45
             },
             {
-              "value": 18,
-              "element": 34
+              "value": 19,
+              "element": 36
             },
             {
-              "value": 17,
-              "element": 36
+              "value": 18,
+              "element": 34
             },
             {
               "value": 16,
@@ -2012,10 +2012,6 @@
             },
             {
               "value": 2,
-              "element": 32
-            },
-            {
-              "value": 2,
               "element": 618
             }
           ],
@@ -2029,12 +2025,12 @@
               "element": 316
             },
             {
-              "value": 18,
-              "element": 300
+              "value": 22,
+              "element": 305
             },
             {
               "value": 18,
-              "element": 305
+              "element": 300
             },
             {
               "value": 17,
@@ -2090,11 +2086,11 @@
               "element": 53
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 37
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 47
             },
             {
@@ -2118,12 +2114,8 @@
               "element": 34
             },
             {
-              "value": 2,
+              "value": 3,
               "element": 32
-            },
-            {
-              "value": 2,
-              "element": 630
             },
             {
               "value": 1,
@@ -2132,6 +2124,10 @@
             {
               "value": 1,
               "element": 618
+            },
+            {
+              "value": 1,
+              "element": 630
             },
             {
               "value": 1,
@@ -2145,11 +2141,11 @@
             },
             {
               "value": 11,
-              "element": 304
+              "element": 315
             },
             {
-              "value": 11,
-              "element": 315
+              "value": 10,
+              "element": 304
             },
             {
               "value": 10,
@@ -3263,7 +3259,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-11-28T22:46:02.904Z",
+  "generated_at": "2026-11-29T03:43:03.705Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
