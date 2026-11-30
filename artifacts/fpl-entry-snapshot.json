@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 710,
-    "overall_rank": 1712041,
+    "overall_rank": 1712579,
     "last_gw_points": 48,
-    "last_gw_rank": 4198514
+    "last_gw_rank": 4202978
   },
   "gameweek": {
     "id": 12,
@@ -99,9 +99,9 @@
       "minutes": 1002,
       "total_points": 78,
       "form": "4.5",
-      "xg": "2.65",
-      "xa": "2.10",
-      "xgi": "4.75",
+      "xg": "2.62",
+      "xa": "2.09",
+      "xgi": "4.71",
       "selected_by_percent": "51.2"
     },
     {
@@ -122,7 +122,7 @@
       "xg": "1.26",
       "xa": "1.05",
       "xgi": "2.31",
-      "selected_by_percent": "47.8"
+      "selected_by_percent": "47.6"
     },
     {
       "id": 124,
@@ -139,10 +139,10 @@
       "minutes": 1060,
       "total_points": 76,
       "form": "4.5",
-      "xg": "3.49",
-      "xa": "2.78",
-      "xgi": "6.27",
-      "selected_by_percent": "49.9"
+      "xg": "3.53",
+      "xa": "2.81",
+      "xgi": "6.34",
+      "selected_by_percent": "49.8"
     },
     {
       "id": 154,
@@ -162,7 +162,7 @@
       "xg": "2.58",
       "xa": "1.28",
       "xgi": "3.86",
-      "selected_by_percent": "24.9"
+      "selected_by_percent": "24.7"
     },
     {
       "id": 40,
@@ -182,7 +182,7 @@
       "xg": "3.37",
       "xa": "1.68",
       "xgi": "5.05",
-      "selected_by_percent": "54.1"
+      "selected_by_percent": "53.9"
     },
     {
       "id": 68,
@@ -199,10 +199,10 @@
       "minutes": 1020,
       "total_points": 76,
       "form": "6.0",
-      "xg": "4.62",
-      "xa": "2.46",
-      "xgi": "7.08",
-      "selected_by_percent": "34.9"
+      "xg": "4.64",
+      "xa": "2.56",
+      "xgi": "7.20",
+      "selected_by_percent": "35.2"
     },
     {
       "id": 166,
@@ -222,7 +222,7 @@
       "xg": "3.87",
       "xa": "1.15",
       "xgi": "5.02",
-      "selected_by_percent": "37.2"
+      "selected_by_percent": "37.0"
     },
     {
       "id": 79,
@@ -233,16 +233,16 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 6.6,
+      "price": 6.7,
       "status": "a",
       "news": "",
       "minutes": 1011,
       "total_points": 74,
       "form": "7.8",
       "xg": "5.61",
-      "xa": "1.27",
-      "xgi": "6.88",
-      "selected_by_percent": "29.1"
+      "xa": "1.23",
+      "xgi": "6.84",
+      "selected_by_percent": "29.3"
     },
     {
       "id": 411,
@@ -256,13 +256,13 @@
       "price": 15.7,
       "status": "a",
       "news": "",
-      "minutes": 1043,
+      "minutes": 1069,
       "total_points": 81,
       "form": "3.8",
       "xg": "8.46",
-      "xa": "0.94",
-      "xgi": "9.40",
-      "selected_by_percent": "75.4"
+      "xa": "0.95",
+      "xgi": "9.41",
+      "selected_by_percent": "75.5"
     },
     {
       "id": 58,
@@ -293,7 +293,7 @@
       "multiplier": 0,
       "captain": false,
       "vice_captain": false,
-      "price": 7.8,
+      "price": 7.7,
       "status": "a",
       "news": "",
       "minutes": 958,
@@ -302,7 +302,7 @@
       "xg": "4.78",
       "xa": "1.82",
       "xgi": "6.60",
-      "selected_by_percent": "16.2"
+      "selected_by_percent": "15.8"
     },
     {
       "id": 650,
@@ -2694,7 +2694,7 @@
               "element": 567
             },
             {
-              "value": 29,
+              "value": 30,
               "element": 449
             },
             {
@@ -2710,7 +2710,7 @@
               "element": 445
             },
             {
-              "value": 22,
+              "value": 21,
               "element": 448
             },
             {
@@ -2722,7 +2722,7 @@
               "element": 454
             },
             {
-              "value": 10,
+              "value": 12,
               "element": 456
             },
             {
@@ -2756,24 +2756,28 @@
               "element": 129
             },
             {
-              "value": 16,
+              "value": 15,
               "element": 125
+            },
+            {
+              "value": 14,
+              "element": 127
+            },
+            {
+              "value": 13,
+              "element": 113
             },
             {
               "value": 13,
               "element": 639
             },
             {
-              "value": 10,
-              "element": 113
-            },
-            {
-              "value": 10,
-              "element": 127
+              "value": 9,
+              "element": 120
             },
             {
               "value": 9,
-              "element": 120
+              "element": 124
             },
             {
               "value": 8,
@@ -2782,10 +2786,6 @@
             {
               "value": 8,
               "element": 122
-            },
-            {
-              "value": 8,
-              "element": 124
             },
             {
               "value": 4,
@@ -2837,7 +2837,7 @@
               "element": 449
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 448
             },
             {
@@ -2861,16 +2861,16 @@
               "element": 460
             },
             {
-              "value": 4,
+              "value": 3,
               "element": 464
             },
             {
               "value": 2,
-              "element": 593
+              "element": 465
             },
             {
-              "value": 1,
-              "element": 465
+              "value": 2,
+              "element": 593
             }
           ],
           "h": [
@@ -2879,12 +2879,16 @@
               "element": 639
             },
             {
-              "value": 9,
+              "value": 10,
               "element": 127
             },
             {
-              "value": 6,
+              "value": 7,
               "element": 124
+            },
+            {
+              "value": 5,
+              "element": 113
             },
             {
               "value": 4,
@@ -2893,10 +2897,6 @@
             {
               "value": 4,
               "element": 138
-            },
-            {
-              "value": 3,
-              "element": 113
             },
             {
               "value": 3,
@@ -3095,7 +3095,7 @@
               "element": 295
             },
             {
-              "value": 43,
+              "value": 40,
               "element": 290
             },
             {
@@ -3103,7 +3103,7 @@
               "element": 642
             },
             {
-              "value": 13,
+              "value": 16,
               "element": 576
             },
             {
@@ -3124,6 +3124,10 @@
             },
             {
               "value": 3,
+              "element": 586
+            },
+            {
+              "value": 3,
               "element": 617
             },
             {
@@ -3141,10 +3145,6 @@
             {
               "value": 2,
               "element": 279
-            },
-            {
-              "value": 1,
-              "element": 586
             },
             {
               "value": -3,
@@ -3169,19 +3169,19 @@
               "element": 644
             },
             {
-              "value": 16,
-              "element": 42
+              "value": 18,
+              "element": 214
             },
             {
-              "value": 15,
-              "element": 214
+              "value": 16,
+              "element": 42
             },
             {
               "value": 13,
               "element": 647
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 207
             },
             {
@@ -3193,7 +3193,7 @@
               "element": 198
             },
             {
-              "value": 4,
+              "value": 5,
               "element": 202
             },
             {
@@ -3206,15 +3206,15 @@
             },
             {
               "value": 2,
-              "element": 204
-            },
-            {
-              "value": 2,
               "element": 595
             },
             {
               "value": -2,
               "element": 588
+            },
+            {
+              "value": -3,
+              "element": 153
             }
           ]
         },
@@ -3222,7 +3222,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 9,
+              "value": 10,
               "element": 279
             },
             {
@@ -3239,14 +3239,14 @@
             },
             {
               "value": 8,
-              "element": 638
-            },
-            {
-              "value": 6,
               "element": 290
             },
             {
-              "value": 6,
+              "value": 8,
+              "element": 638
+            },
+            {
+              "value": 5,
               "element": 295
             },
             {
@@ -3288,7 +3288,7 @@
               "element": 207
             },
             {
-              "value": 7,
+              "value": 6,
               "element": 204
             },
             {
@@ -3486,11 +3486,11 @@
             },
             {
               "value": 19,
-              "element": 566
+              "element": 70
             },
             {
               "value": 17,
-              "element": 70
+              "element": 566
             },
             {
               "value": 14,
@@ -3501,20 +3501,16 @@
               "element": 57
             },
             {
-              "value": 11,
-              "element": 75
-            },
-            {
               "value": 10,
               "element": 60
             },
             {
               "value": 9,
-              "element": 67
+              "element": 75
             },
             {
-              "value": 6,
-              "element": 61
+              "value": 8,
+              "element": 67
             },
             {
               "value": 6,
@@ -3523,6 +3519,10 @@
             {
               "value": 5,
               "element": 74
+            },
+            {
+              "value": 4,
+              "element": 61
             },
             {
               "value": 3,
@@ -3555,7 +3555,7 @@
               "element": 250
             },
             {
-              "value": 11,
+              "value": 13,
               "element": 580
             },
             {
@@ -3608,7 +3608,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 14,
+              "value": 15,
               "element": 60
             },
             {
@@ -3644,7 +3644,7 @@
               "element": 64
             },
             {
-              "value": 3,
+              "value": 2,
               "element": 70
             },
             {
@@ -3666,7 +3666,7 @@
           ],
           "h": [
             {
-              "value": 11,
+              "value": 12,
               "element": 256
             },
             {
@@ -3707,15 +3707,15 @@
             },
             {
               "value": 2,
-              "element": 266
-            },
-            {
-              "value": 2,
               "element": 271
             },
             {
               "value": 1,
               "element": 258
+            },
+            {
+              "value": 1,
+              "element": 266
             }
           ]
         }
@@ -3848,7 +3848,7 @@
               "element": 515
             },
             {
-              "value": 37,
+              "value": 39,
               "element": 502
             },
             {
@@ -3888,7 +3888,7 @@
               "element": 601
             },
             {
-              "value": 6,
+              "value": 4,
               "element": 526
             },
             {
@@ -3914,7 +3914,7 @@
               "element": 613
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 539
             },
             {
@@ -3923,23 +3923,27 @@
             },
             {
               "value": 8,
-              "element": 553
-            },
-            {
-              "value": 7,
-              "element": 533
-            },
-            {
-              "value": 7,
               "element": 545
+            },
+            {
+              "value": 8,
+              "element": 553
             },
             {
               "value": 6,
               "element": 529
             },
             {
+              "value": 6,
+              "element": 533
+            },
+            {
               "value": 5,
               "element": 536
+            },
+            {
+              "value": 5,
+              "element": 549
             },
             {
               "value": 3,
@@ -3952,10 +3956,6 @@
             {
               "value": 3,
               "element": 646
-            },
-            {
-              "value": 2,
-              "element": 549
             },
             {
               "value": 2,
@@ -3980,11 +3980,11 @@
             },
             {
               "value": 9,
-              "element": 512
+              "element": 112
             },
             {
-              "value": 7,
-              "element": 112
+              "value": 8,
+              "element": 512
             },
             {
               "value": 7,
@@ -4007,6 +4007,10 @@
               "element": 502
             },
             {
+              "value": 3,
+              "element": 526
+            },
+            {
               "value": 2,
               "element": 515
             },
@@ -4017,10 +4021,6 @@
             {
               "value": 2,
               "element": 525
-            },
-            {
-              "value": 2,
-              "element": 526
             },
             {
               "value": 2,
@@ -4037,7 +4037,7 @@
           ],
           "h": [
             {
-              "value": 10,
+              "value": 11,
               "element": 539
             },
             {
@@ -4054,11 +4054,11 @@
             },
             {
               "value": 6,
-              "element": 545
+              "element": 533
             },
             {
               "value": 5,
-              "element": 533
+              "element": 545
             },
             {
               "value": 4,
@@ -4077,12 +4077,12 @@
               "element": 549
             },
             {
-              "value": 1,
-              "element": 550
+              "value": 2,
+              "element": 551
             },
             {
               "value": 1,
-              "element": 551
+              "element": 550
             }
           ]
         }
@@ -4095,16 +4095,16 @@
       "code": 2645305,
       "event": 12,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 111,
       "kickoff_time": "2026-11-29T16:30:00Z",
-      "minutes": 63,
+      "minutes": 90,
       "provisional_start_time": false,
       "started": true,
       "team_a": 15,
       "team_a_score": 2,
       "team_h": 1,
-      "team_h_score": 1,
+      "team_h_score": 2,
       "stats": [
         {
           "identifier": "goals_scored",
@@ -4119,6 +4119,10 @@
             }
           ],
           "h": [
+            {
+              "value": 1,
+              "element": 5
+            },
             {
               "value": 1,
               "element": 26
@@ -4138,6 +4142,10 @@
             }
           ],
           "h": [
+            {
+              "value": 1,
+              "element": 14
+            },
             {
               "value": 1,
               "element": 17
@@ -4169,9 +4177,21 @@
             {
               "value": 1,
               "element": 237
+            },
+            {
+              "value": 1,
+              "element": 384
+            },
+            {
+              "value": 1,
+              "element": 388
             }
           ],
           "h": [
+            {
+              "value": 1,
+              "element": 5
+            },
             {
               "value": 1,
               "element": 8
@@ -4195,7 +4215,7 @@
           "identifier": "saves",
           "a": [
             {
-              "value": 3,
+              "value": 4,
               "element": 384
             }
           ],
@@ -4214,8 +4234,8 @@
               "element": 411
             },
             {
-              "value": 2,
-              "element": 155
+              "value": 1,
+              "element": 616
             }
           ],
           "h": [
@@ -4229,48 +4249,56 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 33,
+              "value": 36,
               "element": 411
             },
             {
-              "value": 30,
-              "element": 155
-            },
-            {
-              "value": 22,
+              "value": 28,
               "element": 616
             },
             {
-              "value": 17,
+              "value": 25,
               "element": 237
             },
             {
+              "value": 24,
+              "element": 155
+            },
+            {
               "value": 15,
-              "element": 391
+              "element": 481
             },
             {
               "value": 14,
               "element": 400
             },
             {
-              "value": 13,
-              "element": 481
+              "value": 12,
+              "element": 391
             },
             {
-              "value": 11,
-              "element": 384
+              "value": 7,
+              "element": 393
             },
             {
-              "value": 11,
+              "value": 6,
               "element": 388
             },
             {
               "value": 6,
-              "element": 393
+              "element": 389
             },
             {
               "value": 5,
-              "element": 389
+              "element": 398
+            },
+            {
+              "value": 4,
+              "element": 384
+            },
+            {
+              "value": 4,
+              "element": 406
             }
           ],
           "h": [
@@ -4279,8 +4307,16 @@
               "element": 26
             },
             {
-              "value": 14,
+              "value": 20,
               "element": 16
+            },
+            {
+              "value": 17,
+              "element": 452
+            },
+            {
+              "value": 15,
+              "element": 14
             },
             {
               "value": 13,
@@ -4288,18 +4324,22 @@
             },
             {
               "value": 12,
-              "element": 452
+              "element": 1
             },
             {
-              "value": 10,
-              "element": 1
+              "value": 11,
+              "element": 5
             },
             {
               "value": 9,
               "element": 557
             },
             {
-              "value": 6,
+              "value": 8,
+              "element": 7
+            },
+            {
+              "value": 8,
               "element": 31
             },
             {
@@ -4307,28 +4347,20 @@
               "element": 15
             },
             {
-              "value": 3,
+              "value": 4,
               "element": 4
             },
             {
-              "value": 3,
-              "element": 14
-            },
-            {
               "value": 2,
-              "element": 7
+              "element": 20
             },
             {
               "value": 1,
-              "element": 25
-            },
-            {
-              "value": -1,
               "element": 9
             },
             {
-              "value": -3,
-              "element": 5
+              "value": -2,
+              "element": 25
             },
             {
               "value": -4,
@@ -4340,24 +4372,28 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 6,
+              "value": 10,
               "element": 388
             },
             {
-              "value": 6,
+              "value": 10,
+              "element": 393
+            },
+            {
+              "value": 8,
               "element": 391
             },
             {
-              "value": 6,
-              "element": 393
+              "value": 8,
+              "element": 411
+            },
+            {
+              "value": 8,
+              "element": 481
             },
             {
               "value": 6,
               "element": 400
-            },
-            {
-              "value": 5,
-              "element": 481
             },
             {
               "value": 4,
@@ -4368,30 +4404,46 @@
               "element": 155
             },
             {
-              "value": 2,
-              "element": 411
-            },
-            {
-              "value": 1,
+              "value": 3,
               "element": 237
             },
             {
-              "value": 1,
+              "value": 3,
               "element": 389
+            },
+            {
+              "value": 1,
+              "element": 398
+            },
+            {
+              "value": 1,
+              "element": 406
             }
           ],
           "h": [
             {
-              "value": 9,
+              "value": 12,
               "element": 452
             },
             {
-              "value": 5,
+              "value": 7,
               "element": 5
             },
             {
-              "value": 5,
+              "value": 6,
+              "element": 4
+            },
+            {
+              "value": 6,
               "element": 31
+            },
+            {
+              "value": 4,
+              "element": 7
+            },
+            {
+              "value": 4,
+              "element": 9
             },
             {
               "value": 4,
@@ -4399,15 +4451,11 @@
             },
             {
               "value": 3,
-              "element": 4
-            },
-            {
-              "value": 3,
               "element": 8
             },
             {
               "value": 3,
-              "element": 9
+              "element": 14
             },
             {
               "value": 3,
@@ -4415,19 +4463,23 @@
             },
             {
               "value": 3,
+              "element": 17
+            },
+            {
+              "value": 3,
+              "element": 25
+            },
+            {
+              "value": 3,
               "element": 557
             },
             {
               "value": 2,
-              "element": 17
+              "element": 26
             },
             {
               "value": 1,
-              "element": 7
-            },
-            {
-              "value": 1,
-              "element": 25
+              "element": 20
             }
           ]
         }
@@ -5387,7 +5439,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-11-29T17:56:35.898Z",
+  "generated_at": "2026-11-30T00:23:42.583Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
