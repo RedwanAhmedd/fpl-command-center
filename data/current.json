@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 773,
-    "overall_rank": 1135400,
+    "overall_rank": 1164897,
     "last_gw_points": 63,
-    "last_gw_rank": 223828
+    "last_gw_rank": 258805
   },
   "gameweek": {
     "id": 13,
@@ -23,14 +23,14 @@
     "current_official_event": 13
   },
   "gw_stats": {
-    "points": 62,
-    "total_points": 772,
-    "overall_rank": 1160858,
-    "rank": 250884,
-    "rank_sort": 252580,
+    "points": 63,
+    "total_points": 773,
+    "overall_rank": 1164898,
+    "rank": 258806,
+    "rank_sort": 260681,
     "event_transfers": 2,
     "event_transfers_cost": 0,
-    "points_on_bench": 5,
+    "points_on_bench": 6,
     "bank": 2.4,
     "value": 102.6
   },
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "25.6"
+      "selected_by_percent": "25.8"
     },
     {
       "id": 586,
@@ -82,7 +82,7 @@
       "xg": "0.70",
       "xa": "0.01",
       "xgi": "0.71",
-      "selected_by_percent": "4.4"
+      "selected_by_percent": "4.3"
     },
     {
       "id": 115,
@@ -102,7 +102,7 @@
       "xg": "2.64",
       "xa": "2.67",
       "xgi": "5.31",
-      "selected_by_percent": "51.4"
+      "selected_by_percent": "51.5"
     },
     {
       "id": 8,
@@ -113,7 +113,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 5.8,
+      "price": 5.7,
       "status": "a",
       "news": "",
       "minutes": 902,
@@ -122,7 +122,7 @@
       "xg": "1.26",
       "xa": "1.05",
       "xgi": "2.31",
-      "selected_by_percent": "45.0"
+      "selected_by_percent": "44.0"
     },
     {
       "id": 124,
@@ -142,7 +142,7 @@
       "xg": "3.62",
       "xa": "3.16",
       "xgi": "6.78",
-      "selected_by_percent": "48.8"
+      "selected_by_percent": "48.5"
     },
     {
       "id": 366,
@@ -162,7 +162,7 @@
       "xg": "2.73",
       "xa": "2.73",
       "xgi": "5.46",
-      "selected_by_percent": "27.2"
+      "selected_by_percent": "28.5"
     },
     {
       "id": 480,
@@ -182,7 +182,7 @@
       "xg": "4.31",
       "xa": "2.91",
       "xgi": "7.22",
-      "selected_by_percent": "11.9"
+      "selected_by_percent": "12.3"
     },
     {
       "id": 68,
@@ -202,7 +202,7 @@
       "xg": "4.64",
       "xa": "2.68",
       "xgi": "7.32",
-      "selected_by_percent": "36.9"
+      "selected_by_percent": "37.3"
     },
     {
       "id": 166,
@@ -219,10 +219,10 @@
       "minutes": 949,
       "total_points": 60,
       "form": "4.2",
-      "xg": "4.10",
+      "xg": "4.05",
       "xa": "1.16",
-      "xgi": "5.26",
-      "selected_by_percent": "35.7"
+      "xgi": "5.21",
+      "selected_by_percent": "35.5"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "5.71",
       "xa": "1.26",
       "xgi": "6.97",
-      "selected_by_percent": "30.8"
+      "selected_by_percent": "31.3"
     },
     {
       "id": 411,
@@ -262,7 +262,7 @@
       "xg": "9.03",
       "xa": "0.96",
       "xgi": "9.99",
-      "selected_by_percent": "76.2"
+      "selected_by_percent": "76.3"
     },
     {
       "id": 58,
@@ -302,7 +302,7 @@
       "xg": "5.19",
       "xa": "2.15",
       "xgi": "7.34",
-      "selected_by_percent": "13.9"
+      "selected_by_percent": "13.8"
     },
     {
       "id": 650,
@@ -316,9 +316,9 @@
       "price": 4.5,
       "status": "a",
       "news": "",
-      "minutes": 810,
-      "total_points": 37,
-      "form": "1.8",
+      "minutes": 900,
+      "total_points": 38,
+      "form": "2.0",
       "xg": "0.64",
       "xa": "0.09",
       "xgi": "0.73",
@@ -333,7 +333,7 @@
       "multiplier": 0,
       "captain": false,
       "vice_captain": false,
-      "price": 5.2,
+      "price": 5.3,
       "status": "a",
       "news": "",
       "minutes": 1170,
@@ -342,7 +342,7 @@
       "xg": "0.85",
       "xa": "0.27",
       "xgi": "1.12",
-      "selected_by_percent": "10.1"
+      "selected_by_percent": "10.7"
     }
   ],
   "bank": 2.4,
@@ -543,18 +543,18 @@
     },
     {
       "event": 13,
-      "points": 62,
-      "total_points": 772,
-      "rank": 250884,
-      "rank_sort": 252580,
-      "overall_rank": 1160858,
+      "points": 63,
+      "total_points": 773,
+      "rank": 258806,
+      "rank_sort": 260681,
+      "overall_rank": 1164898,
       "percentile_rank": 5,
       "overall_rank_percentage": "10",
       "bank": 24,
       "value": 1026,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 5
+      "points_on_bench": 6
     }
   ],
   "transfers": [
@@ -2658,6 +2658,10 @@
             {
               "value": 1,
               "element": 232
+            },
+            {
+              "value": 1,
+              "element": 238
             }
           ],
           "h": [
@@ -2679,12 +2683,12 @@
               "element": 232
             },
             {
-              "value": 23,
-              "element": 239
+              "value": 24,
+              "element": 238
             },
             {
-              "value": 22,
-              "element": 238
+              "value": 19,
+              "element": 239
             },
             {
               "value": 13,
@@ -2741,7 +2745,7 @@
           ],
           "h": [
             {
-              "value": 38,
+              "value": 36,
               "element": 54
             },
             {
@@ -2753,7 +2757,7 @@
               "element": 32
             },
             {
-              "value": 16,
+              "value": 19,
               "element": 41
             },
             {
@@ -2769,7 +2773,7 @@
               "element": 45
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 630
             },
             {
@@ -2777,16 +2781,16 @@
               "element": 597
             },
             {
-              "value": 8,
-              "element": 53
-            },
-            {
-              "value": 7,
+              "value": 9,
               "element": 34
             },
             {
               "value": 7,
               "element": 52
+            },
+            {
+              "value": 7,
+              "element": 53
             },
             {
               "value": 6,
@@ -2814,11 +2818,11 @@
               "element": 230
             },
             {
-              "value": 13,
+              "value": 14,
               "element": 239
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 238
             },
             {
@@ -2854,17 +2858,17 @@
               "element": 231
             },
             {
-              "value": 2,
-              "element": 249
+              "value": 1,
+              "element": 242
             },
             {
               "value": 1,
-              "element": 242
+              "element": 249
             }
           ],
           "h": [
             {
-              "value": 10,
+              "value": 9,
               "element": 54
             },
             {
@@ -2884,7 +2888,7 @@
               "element": 37
             },
             {
-              "value": 6,
+              "value": 7,
               "element": 45
             },
             {
@@ -2892,16 +2896,16 @@
               "element": 52
             },
             {
-              "value": 5,
+              "value": 4,
               "element": 36
             },
             {
               "value": 4,
-              "element": 47
+              "element": 630
             },
             {
-              "value": 4,
-              "element": 630
+              "value": 3,
+              "element": 47
             },
             {
               "value": 3,
@@ -4012,17 +4016,366 @@
       "code": 2645324,
       "event": 13,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 130,
       "kickoff_time": "2026-12-03T20:00:00Z",
-      "minutes": 0,
+      "minutes": 90,
       "provisional_start_time": false,
-      "started": false,
+      "started": true,
       "team_a": 10,
-      "team_a_score": null,
+      "team_a_score": 1,
       "team_h": 19,
-      "team_h_score": null,
-      "stats": [],
+      "team_h_score": 1,
+      "stats": [
+        {
+          "identifier": "goals_scored",
+          "a": [
+            {
+              "value": 1,
+              "element": 271
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 520
+            }
+          ]
+        },
+        {
+          "identifier": "assists",
+          "a": [
+            {
+              "value": 1,
+              "element": 254
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 401
+            }
+          ]
+        },
+        {
+          "identifier": "own_goals",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_saved",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_missed",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "yellow_cards",
+          "a": [
+            {
+              "value": 1,
+              "element": 250
+            },
+            {
+              "value": 1,
+              "element": 650
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 112
+            }
+          ]
+        },
+        {
+          "identifier": "red_cards",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "saves",
+          "a": [],
+          "h": [
+            {
+              "value": 3,
+              "element": 496
+            }
+          ]
+        },
+        {
+          "identifier": "bonus",
+          "a": [
+            {
+              "value": 3,
+              "element": 271
+            },
+            {
+              "value": 2,
+              "element": 254
+            },
+            {
+              "value": 1,
+              "element": 580
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 520
+            }
+          ]
+        },
+        {
+          "identifier": "bps",
+          "a": [
+            {
+              "value": 30,
+              "element": 271
+            },
+            {
+              "value": 26,
+              "element": 254
+            },
+            {
+              "value": 24,
+              "element": 580
+            },
+            {
+              "value": 19,
+              "element": 265
+            },
+            {
+              "value": 18,
+              "element": 257
+            },
+            {
+              "value": 15,
+              "element": 256
+            },
+            {
+              "value": 9,
+              "element": 269
+            },
+            {
+              "value": 8,
+              "element": 261
+            },
+            {
+              "value": 8,
+              "element": 650
+            },
+            {
+              "value": 6,
+              "element": 268
+            },
+            {
+              "value": 5,
+              "element": 635
+            },
+            {
+              "value": 4,
+              "element": 569
+            },
+            {
+              "value": 4,
+              "element": 570
+            },
+            {
+              "value": 3,
+              "element": 266
+            },
+            {
+              "value": 1,
+              "element": 250
+            }
+          ],
+          "h": [
+            {
+              "value": 24,
+              "element": 520
+            },
+            {
+              "value": 19,
+              "element": 401
+            },
+            {
+              "value": 18,
+              "element": 503
+            },
+            {
+              "value": 15,
+              "element": 496
+            },
+            {
+              "value": 15,
+              "element": 498
+            },
+            {
+              "value": 14,
+              "element": 522
+            },
+            {
+              "value": 13,
+              "element": 455
+            },
+            {
+              "value": 12,
+              "element": 601
+            },
+            {
+              "value": 11,
+              "element": 525
+            },
+            {
+              "value": 10,
+              "element": 506
+            },
+            {
+              "value": 8,
+              "element": 512
+            },
+            {
+              "value": 4,
+              "element": 519
+            },
+            {
+              "value": 3,
+              "element": 112
+            },
+            {
+              "value": 3,
+              "element": 499
+            },
+            {
+              "value": 3,
+              "element": 502
+            },
+            {
+              "value": 3,
+              "element": 521
+            }
+          ]
+        },
+        {
+          "identifier": "defensive_contribution",
+          "a": [
+            {
+              "value": 16,
+              "element": 256
+            },
+            {
+              "value": 13,
+              "element": 580
+            },
+            {
+              "value": 10,
+              "element": 265
+            },
+            {
+              "value": 9,
+              "element": 254
+            },
+            {
+              "value": 8,
+              "element": 257
+            },
+            {
+              "value": 8,
+              "element": 261
+            },
+            {
+              "value": 8,
+              "element": 650
+            },
+            {
+              "value": 4,
+              "element": 268
+            },
+            {
+              "value": 4,
+              "element": 271
+            },
+            {
+              "value": 3,
+              "element": 269
+            },
+            {
+              "value": 2,
+              "element": 635
+            },
+            {
+              "value": 1,
+              "element": 570
+            }
+          ],
+          "h": [
+            {
+              "value": 14,
+              "element": 522
+            },
+            {
+              "value": 12,
+              "element": 455
+            },
+            {
+              "value": 9,
+              "element": 498
+            },
+            {
+              "value": 8,
+              "element": 525
+            },
+            {
+              "value": 6,
+              "element": 601
+            },
+            {
+              "value": 4,
+              "element": 503
+            },
+            {
+              "value": 4,
+              "element": 506
+            },
+            {
+              "value": 3,
+              "element": 512
+            },
+            {
+              "value": 3,
+              "element": 519
+            },
+            {
+              "value": 3,
+              "element": 520
+            },
+            {
+              "value": 2,
+              "element": 112
+            },
+            {
+              "value": 2,
+              "element": 401
+            },
+            {
+              "value": 1,
+              "element": 499
+            },
+            {
+              "value": 1,
+              "element": 502
+            },
+            {
+              "value": 1,
+              "element": 521
+            }
+          ]
+        }
+      ],
       "team_h_difficulty": 2,
       "team_a_difficulty": 3,
       "pulse_id": 0
@@ -4978,7 +5331,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-03T04:56:08.540Z",
+  "generated_at": "2026-12-04T05:54:23.385Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
