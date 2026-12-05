@@ -10,33 +10,33 @@
   "manager": {
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
-    "overall_points": 774,
-    "overall_rank": 1233218,
-    "last_gw_points": 64,
-    "last_gw_rank": 362779
+    "overall_points": 776,
+    "overall_rank": 1283336,
+    "last_gw_points": 2,
+    "last_gw_rank": 7626675
   },
   "gameweek": {
-    "id": 13,
-    "name": "Gameweek 13",
-    "deadline": "2026-12-01T18:30:00Z",
-    "finished": true,
-    "current_official_event": 13
+    "id": 14,
+    "name": "Gameweek 14",
+    "deadline": "2026-12-05T11:00:00Z",
+    "finished": false,
+    "current_official_event": 14
   },
   "gw_stats": {
-    "points": 64,
+    "points": 0,
     "total_points": 774,
     "overall_rank": 1233218,
-    "rank": 362789,
-    "rank_sort": 365073,
-    "event_transfers": 2,
+    "rank": null,
+    "rank_sort": null,
+    "event_transfers": 0,
     "event_transfers_cost": 0,
-    "points_on_bench": 5,
+    "points_on_bench": 0,
     "bank": 2.4,
-    "value": 102.6
+    "value": 102.9
   },
   "captain": {
-    "id": 411,
-    "name": "Haaland",
+    "id": 79,
+    "name": "Evanilson",
     "multiplier": 2
   },
   "vice_captain": {
@@ -58,38 +58,18 @@
       "news": "",
       "minutes": 1170,
       "total_points": 71,
-      "form": "5.0",
+      "form": "4.0",
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "25.9"
-    },
-    {
-      "id": 586,
-      "name": "Mendy",
-      "team_id": 11,
-      "team": "HUL",
-      "position": 2,
-      "multiplier": 1,
-      "captain": false,
-      "vice_captain": false,
-      "price": 4.1,
-      "status": "d",
-      "news": "Head injury - 75% chance of playing",
-      "minutes": 789,
-      "total_points": 45,
-      "form": "3.5",
-      "xg": "0.70",
-      "xa": "0.01",
-      "xgi": "0.71",
-      "selected_by_percent": "4.3"
+      "selected_by_percent": "26.3"
     },
     {
       "id": 115,
       "name": "De Cuyper",
       "team_id": 5,
       "team": "BHA",
-      "position": 3,
+      "position": 2,
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
@@ -98,58 +78,98 @@
       "news": "",
       "minutes": 1071,
       "total_points": 83,
-      "form": "3.5",
+      "form": "2.8",
       "xg": "2.64",
       "xa": "2.67",
       "xgi": "5.31",
-      "selected_by_percent": "51.4"
+      "selected_by_percent": "52.1"
     },
     {
-      "id": 650,
-      "name": "Affengruber",
-      "team_id": 10,
-      "team": "FUL",
+      "id": 334,
+      "name": "Muharemović",
+      "team_id": 13,
+      "team": "LEE",
+      "position": 3,
+      "multiplier": 1,
+      "captain": false,
+      "vice_captain": false,
+      "price": 5.3,
+      "status": "a",
+      "news": "",
+      "minutes": 1170,
+      "total_points": 67,
+      "form": "4.2",
+      "xg": "0.85",
+      "xa": "0.27",
+      "xgi": "1.12",
+      "selected_by_percent": "11.6"
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team_id": 1,
+      "team": "ARS",
       "position": 4,
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 4.5,
+      "price": 5.7,
       "status": "a",
       "news": "",
-      "minutes": 900,
-      "total_points": 38,
-      "form": "2.0",
-      "xg": "0.64",
-      "xa": "0.09",
-      "xgi": "0.73",
-      "selected_by_percent": "0.4"
+      "minutes": 902,
+      "total_points": 58,
+      "form": "1.4",
+      "xg": "1.26",
+      "xa": "1.05",
+      "xgi": "2.31",
+      "selected_by_percent": "42.5"
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "team_id": 3,
-      "team": "BOU",
+      "id": 427,
+      "name": "Mbeumo",
+      "team_id": 16,
+      "team": "MUN",
       "position": 5,
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 7,
+      "price": 7.7,
       "status": "a",
       "news": "",
-      "minutes": 1048,
-      "total_points": 77,
-      "form": "5.5",
-      "xg": "4.64",
-      "xa": "2.68",
-      "xgi": "7.32",
-      "selected_by_percent": "38.4"
+      "minutes": 1003,
+      "total_points": 52,
+      "form": "1.6",
+      "xg": "5.19",
+      "xa": "2.15",
+      "xgi": "7.34",
+      "selected_by_percent": "13.5"
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team_id": 14,
+      "team": "LIV",
+      "position": 6,
+      "multiplier": 1,
+      "captain": false,
+      "vice_captain": true,
+      "price": 7.9,
+      "status": "a",
+      "news": "",
+      "minutes": 1141,
+      "total_points": 79,
+      "form": "9.2",
+      "xg": "2.83",
+      "xa": "2.77",
+      "xgi": "5.60",
+      "selected_by_percent": "32.0"
     },
     {
       "id": 480,
       "name": "Gibbs-White",
       "team_id": 18,
       "team": "NFO",
-      "position": 6,
+      "position": 7,
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
@@ -158,78 +178,38 @@
       "news": "",
       "minutes": 1080,
       "total_points": 62,
-      "form": "7.0",
+      "form": "5.6",
       "xg": "4.31",
       "xa": "2.91",
       "xgi": "7.22",
-      "selected_by_percent": "13.1"
+      "selected_by_percent": "13.3"
     },
     {
-      "id": 366,
-      "name": "Wirtz",
-      "team_id": 14,
-      "team": "LIV",
-      "position": 7,
-      "multiplier": 1,
-      "captain": false,
-      "vice_captain": true,
-      "price": 7.9,
-      "status": "a",
-      "news": "",
-      "minutes": 1059,
-      "total_points": 77,
-      "form": "11.0",
-      "xg": "2.73",
-      "xa": "2.73",
-      "xgi": "5.46",
-      "selected_by_percent": "30.7"
-    },
-    {
-      "id": 124,
-      "name": "Groß",
-      "team_id": 5,
-      "team": "BHA",
+      "id": 68,
+      "name": "Tavernier",
+      "team_id": 3,
+      "team": "BOU",
       "position": 8,
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 6.4,
+      "price": 7,
       "status": "a",
       "news": "",
-      "minutes": 1150,
-      "total_points": 79,
-      "form": "4.8",
-      "xg": "3.62",
-      "xa": "3.16",
-      "xgi": "6.78",
-      "selected_by_percent": "47.8"
-    },
-    {
-      "id": 411,
-      "name": "Haaland",
-      "team_id": 15,
-      "team": "MCI",
-      "position": 9,
-      "multiplier": 2,
-      "captain": true,
-      "vice_captain": false,
-      "price": 15.7,
-      "status": "a",
-      "news": "",
-      "minutes": 1159,
-      "total_points": 89,
-      "form": "5.2",
-      "xg": "9.03",
-      "xa": "0.96",
-      "xgi": "9.99",
-      "selected_by_percent": "76.5"
+      "minutes": 1048,
+      "total_points": 77,
+      "form": "4.4",
+      "xg": "4.64",
+      "xa": "2.68",
+      "xgi": "7.32",
+      "selected_by_percent": "38.6"
     },
     {
       "id": 166,
       "name": "N.Jackson",
       "team_id": 2,
       "team": "AVL",
-      "position": 10,
+      "position": 9,
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
@@ -238,7 +218,7 @@
       "news": "",
       "minutes": 949,
       "total_points": 60,
-      "form": "4.2",
+      "form": "3.4",
       "xg": "4.05",
       "xa": "1.16",
       "xgi": "5.21",
@@ -249,20 +229,40 @@
       "name": "Evanilson",
       "team_id": 3,
       "team": "BOU",
-      "position": 11,
-      "multiplier": 1,
-      "captain": false,
+      "position": 10,
+      "multiplier": 2,
+      "captain": true,
       "vice_captain": false,
       "price": 6.8,
       "status": "a",
       "news": "",
       "minutes": 1089,
       "total_points": 76,
-      "form": "6.0",
+      "form": "4.8",
       "xg": "5.71",
       "xa": "1.26",
       "xgi": "6.97",
-      "selected_by_percent": "32.0"
+      "selected_by_percent": "32.3"
+    },
+    {
+      "id": 411,
+      "name": "Haaland",
+      "team_id": 15,
+      "team": "MCI",
+      "position": 11,
+      "multiplier": 1,
+      "captain": false,
+      "vice_captain": false,
+      "price": 15.7,
+      "status": "a",
+      "news": "",
+      "minutes": 1159,
+      "total_points": 89,
+      "form": "4.2",
+      "xg": "9.03",
+      "xa": "0.96",
+      "xgi": "9.99",
+      "selected_by_percent": "76.7"
     },
     {
       "id": 58,
@@ -285,64 +285,64 @@
       "selected_by_percent": "3.0"
     },
     {
-      "id": 427,
-      "name": "Mbeumo",
-      "team_id": 16,
-      "team": "MUN",
+      "id": 124,
+      "name": "Groß",
+      "team_id": 5,
+      "team": "BHA",
       "position": 13,
       "multiplier": 0,
       "captain": false,
       "vice_captain": false,
-      "price": 7.7,
+      "price": 6.4,
       "status": "a",
       "news": "",
-      "minutes": 1003,
-      "total_points": 52,
-      "form": "2.0",
-      "xg": "5.19",
-      "xa": "2.15",
-      "xgi": "7.34",
-      "selected_by_percent": "13.7"
+      "minutes": 1150,
+      "total_points": 79,
+      "form": "3.8",
+      "xg": "3.62",
+      "xa": "3.16",
+      "xgi": "6.78",
+      "selected_by_percent": "48.4"
     },
     {
-      "id": 8,
-      "name": "Calafiori",
-      "team_id": 1,
-      "team": "ARS",
+      "id": 586,
+      "name": "Mendy",
+      "team_id": 11,
+      "team": "HUL",
       "position": 14,
       "multiplier": 0,
       "captain": false,
       "vice_captain": false,
-      "price": 5.7,
-      "status": "a",
-      "news": "",
-      "minutes": 902,
-      "total_points": 58,
-      "form": "1.8",
-      "xg": "1.26",
-      "xa": "1.05",
-      "xgi": "2.31",
-      "selected_by_percent": "42.5"
+      "price": 4.1,
+      "status": "d",
+      "news": "Head injury - 75% chance of playing",
+      "minutes": 789,
+      "total_points": 45,
+      "form": "2.8",
+      "xg": "0.70",
+      "xa": "0.01",
+      "xgi": "0.71",
+      "selected_by_percent": "4.3"
     },
     {
-      "id": 334,
-      "name": "Muharemović",
-      "team_id": 13,
-      "team": "LEE",
+      "id": 650,
+      "name": "Affengruber",
+      "team_id": 10,
+      "team": "FUL",
       "position": 15,
       "multiplier": 0,
       "captain": false,
       "vice_captain": false,
-      "price": 5.3,
+      "price": 4.5,
       "status": "a",
       "news": "",
-      "minutes": 1170,
-      "total_points": 67,
-      "form": "5.2",
-      "xg": "0.85",
-      "xa": "0.27",
-      "xgi": "1.12",
-      "selected_by_percent": "11.8"
+      "minutes": 900,
+      "total_points": 38,
+      "form": "1.6",
+      "xg": "0.64",
+      "xa": "0.09",
+      "xgi": "0.73",
+      "selected_by_percent": "0.4"
     }
   ],
   "bank": 2.4,
@@ -555,6 +555,21 @@
       "event_transfers": 2,
       "event_transfers_cost": 0,
       "points_on_bench": 5
+    },
+    {
+      "event": 14,
+      "points": 0,
+      "total_points": 774,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 1233218,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 24,
+      "value": 1029,
+      "event_transfers": 0,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "transfers": [
@@ -729,14 +744,326 @@
       "finished_provisional": false,
       "id": 134,
       "kickoff_time": "2026-12-05T12:30:00Z",
-      "minutes": 0,
+      "minutes": 82,
       "provisional_start_time": false,
-      "started": false,
+      "started": true,
       "team_a": 14,
-      "team_a_score": null,
+      "team_a_score": 0,
       "team_h": 6,
-      "team_h_score": null,
-      "stats": [],
+      "team_h_score": 1,
+      "stats": [
+        {
+          "identifier": "goals_scored",
+          "a": [],
+          "h": [
+            {
+              "value": 1,
+              "element": 159
+            },
+            {
+              "value": 1,
+              "element": 170
+            }
+          ]
+        },
+        {
+          "identifier": "assists",
+          "a": [],
+          "h": [
+            {
+              "value": 1,
+              "element": 156
+            }
+          ]
+        },
+        {
+          "identifier": "own_goals",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_saved",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_missed",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "yellow_cards",
+          "a": [
+            {
+              "value": 1,
+              "element": 372
+            },
+            {
+              "value": 1,
+              "element": 579
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 149
+            },
+            {
+              "value": 1,
+              "element": 154
+            }
+          ]
+        },
+        {
+          "identifier": "red_cards",
+          "a": [
+            {
+              "value": 1,
+              "element": 627
+            }
+          ],
+          "h": []
+        },
+        {
+          "identifier": "saves",
+          "a": [
+            {
+              "value": 7,
+              "element": 350
+            }
+          ],
+          "h": [
+            {
+              "value": 2,
+              "element": 28
+            }
+          ]
+        },
+        {
+          "identifier": "bonus",
+          "a": [],
+          "h": [
+            {
+              "value": 3,
+              "element": 159
+            },
+            {
+              "value": 2,
+              "element": 156
+            },
+            {
+              "value": 1,
+              "element": 28
+            }
+          ]
+        },
+        {
+          "identifier": "bps",
+          "a": [
+            {
+              "value": 24,
+              "element": 350
+            },
+            {
+              "value": 14,
+              "element": 379
+            },
+            {
+              "value": 13,
+              "element": 368
+            },
+            {
+              "value": 11,
+              "element": 377
+            },
+            {
+              "value": 9,
+              "element": 356
+            },
+            {
+              "value": 9,
+              "element": 366
+            },
+            {
+              "value": 8,
+              "element": 372
+            },
+            {
+              "value": 7,
+              "element": 362
+            },
+            {
+              "value": 6,
+              "element": 375
+            },
+            {
+              "value": 4,
+              "element": 358
+            },
+            {
+              "value": 4,
+              "element": 579
+            },
+            {
+              "value": 3,
+              "element": 381
+            },
+            {
+              "value": -4,
+              "element": 627
+            }
+          ],
+          "h": [
+            {
+              "value": 42,
+              "element": 159
+            },
+            {
+              "value": 27,
+              "element": 156
+            },
+            {
+              "value": 26,
+              "element": 28
+            },
+            {
+              "value": 23,
+              "element": 151
+            },
+            {
+              "value": 23,
+              "element": 170
+            },
+            {
+              "value": 23,
+              "element": 583
+            },
+            {
+              "value": 22,
+              "element": 152
+            },
+            {
+              "value": 20,
+              "element": 149
+            },
+            {
+              "value": 19,
+              "element": 161
+            },
+            {
+              "value": 16,
+              "element": 40
+            },
+            {
+              "value": 11,
+              "element": 154
+            },
+            {
+              "value": 10,
+              "element": 136
+            },
+            {
+              "value": 7,
+              "element": 144
+            }
+          ]
+        },
+        {
+          "identifier": "defensive_contribution",
+          "a": [
+            {
+              "value": 15,
+              "element": 579
+            },
+            {
+              "value": 9,
+              "element": 372
+            },
+            {
+              "value": 7,
+              "element": 366
+            },
+            {
+              "value": 7,
+              "element": 627
+            },
+            {
+              "value": 6,
+              "element": 356
+            },
+            {
+              "value": 6,
+              "element": 362
+            },
+            {
+              "value": 6,
+              "element": 377
+            },
+            {
+              "value": 4,
+              "element": 358
+            },
+            {
+              "value": 4,
+              "element": 375
+            },
+            {
+              "value": 3,
+              "element": 368
+            },
+            {
+              "value": 1,
+              "element": 379
+            },
+            {
+              "value": 1,
+              "element": 381
+            }
+          ],
+          "h": [
+            {
+              "value": 12,
+              "element": 159
+            },
+            {
+              "value": 7,
+              "element": 161
+            },
+            {
+              "value": 6,
+              "element": 151
+            },
+            {
+              "value": 5,
+              "element": 152
+            },
+            {
+              "value": 5,
+              "element": 154
+            },
+            {
+              "value": 4,
+              "element": 156
+            },
+            {
+              "value": 3,
+              "element": 40
+            },
+            {
+              "value": 3,
+              "element": 136
+            },
+            {
+              "value": 2,
+              "element": 149
+            },
+            {
+              "value": 2,
+              "element": 583
+            }
+          ]
+        }
+      ],
       "team_h_difficulty": 4,
       "team_a_difficulty": 4,
       "pulse_id": 0
@@ -1863,7 +2190,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-05T04:18:21.811Z",
+  "generated_at": "2026-12-05T14:17:50.203Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
