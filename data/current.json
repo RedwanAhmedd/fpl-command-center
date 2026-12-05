@@ -102,7 +102,7 @@
       "xg": "2.64",
       "xa": "2.67",
       "xgi": "5.31",
-      "selected_by_percent": "51.5"
+      "selected_by_percent": "51.4"
     },
     {
       "id": 650,
@@ -133,7 +133,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 6.9,
+      "price": 7,
       "status": "a",
       "news": "",
       "minutes": 1048,
@@ -142,7 +142,7 @@
       "xg": "4.64",
       "xa": "2.68",
       "xgi": "7.32",
-      "selected_by_percent": "38.2"
+      "selected_by_percent": "38.4"
     },
     {
       "id": 480,
@@ -162,7 +162,7 @@
       "xg": "4.31",
       "xa": "2.91",
       "xgi": "7.22",
-      "selected_by_percent": "12.9"
+      "selected_by_percent": "13.1"
     },
     {
       "id": 366,
@@ -173,7 +173,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": true,
-      "price": 7.8,
+      "price": 7.9,
       "status": "a",
       "news": "",
       "minutes": 1059,
@@ -182,7 +182,7 @@
       "xg": "2.73",
       "xa": "2.73",
       "xgi": "5.46",
-      "selected_by_percent": "30.3"
+      "selected_by_percent": "30.7"
     },
     {
       "id": 124,
@@ -202,7 +202,7 @@
       "xg": "3.62",
       "xa": "3.16",
       "xgi": "6.78",
-      "selected_by_percent": "48.0"
+      "selected_by_percent": "47.8"
     },
     {
       "id": 411,
@@ -242,7 +242,7 @@
       "xg": "4.05",
       "xa": "1.16",
       "xgi": "5.21",
-      "selected_by_percent": "34.9"
+      "selected_by_percent": "34.8"
     },
     {
       "id": 79,
@@ -253,7 +253,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 6.7,
+      "price": 6.8,
       "status": "a",
       "news": "",
       "minutes": 1089,
@@ -262,7 +262,7 @@
       "xg": "5.71",
       "xa": "1.26",
       "xgi": "6.97",
-      "selected_by_percent": "31.9"
+      "selected_by_percent": "32.0"
     },
     {
       "id": 58,
@@ -273,7 +273,7 @@
       "multiplier": 0,
       "captain": false,
       "vice_captain": false,
-      "price": 4,
+      "price": 3.9,
       "status": "a",
       "news": "",
       "minutes": 0,
@@ -322,7 +322,7 @@
       "xg": "1.26",
       "xa": "1.05",
       "xgi": "2.31",
-      "selected_by_percent": "42.8"
+      "selected_by_percent": "42.5"
     },
     {
       "id": 334,
@@ -342,7 +342,7 @@
       "xg": "0.85",
       "xa": "0.27",
       "xgi": "1.12",
-      "selected_by_percent": "11.5"
+      "selected_by_percent": "11.8"
     }
   ],
   "bank": 2.4,
@@ -1863,7 +1863,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-04T22:28:48.961Z",
+  "generated_at": "2026-12-05T04:18:21.811Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
