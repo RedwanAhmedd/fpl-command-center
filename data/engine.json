@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T03:54:34.868Z",
+  "generated_at": "2026-12-06T13:23:29.200Z",
   "captaincy": [
     {
       "id": 79,
@@ -182,7 +182,7 @@
         "in": [
           "Ajer"
         ],
-        "projected_edge": 1.98,
+        "projected_edge": 1.99,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
