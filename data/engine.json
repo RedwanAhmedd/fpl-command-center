@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:17:13.926Z",
+  "generated_at": "2026-12-06T03:54:34.868Z",
   "captaincy": [
     {
       "id": 79,
@@ -12,7 +12,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-05T15:00:00Z"
       },
-      "score": 6.68,
+      "score": 6.7,
       "risk": "LOW",
       "rank": 1
     },
@@ -27,7 +27,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-05T15:00:00Z"
       },
-      "score": 6.64,
+      "score": 6.63,
       "risk": "LOW",
       "rank": 2
     },
@@ -42,7 +42,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-05T17:30:00Z"
       },
-      "score": 6.42,
+      "score": 6.44,
       "risk": "LOW",
       "rank": 3
     },
@@ -137,7 +137,7 @@
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 2.86,
+        "projected_edge": 2.85,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -152,7 +152,7 @@
         "in": [
           "Hill"
         ],
-        "projected_edge": 2.28,
+        "projected_edge": 2.27,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -207,12 +207,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Calafiori"
         ],
         "in": [
-          "Silva"
+          "Vuskovic"
         ],
-        "projected_edge": 1.89,
+        "projected_edge": 1.87,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -222,12 +222,12 @@
       {
         "transfers": 1,
         "out": [
-          "Calafiori"
+          "Affengruber"
         ],
         "in": [
-          "Vuskovic"
+          "Silva"
         ],
-        "projected_edge": 1.88,
+        "projected_edge": 1.86,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -242,7 +242,7 @@
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 1.83,
+        "projected_edge": 1.82,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -297,27 +297,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
-        ],
-        "in": [
-          "Ajayi"
-        ],
-        "projected_edge": 1.36,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
           "Calafiori"
         ],
         "in": [
           "Hill"
         ],
-        "projected_edge": 1.3,
+        "projected_edge": 1.29,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -342,10 +327,10 @@
       {
         "transfers": 1,
         "out": [
-          "Mendy"
+          "Affengruber"
         ],
         "in": [
-          "Hill"
+          "Ajayi"
         ],
         "projected_edge": 1.25,
         "affordable": "UNKNOWN",
@@ -357,12 +342,12 @@
       {
         "transfers": 1,
         "out": [
-          "Mbeumo"
+          "Mendy"
         ],
         "in": [
-          "Vuskovic"
+          "Hill"
         ],
-        "projected_edge": 1.22,
+        "projected_edge": 1.24,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -376,6 +361,21 @@
         ],
         "in": [
           "Bogle"
+        ],
+        "projected_edge": 1.21,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Mbeumo"
+        ],
+        "in": [
+          "Vuskovic"
         ],
         "projected_edge": 1.21,
         "affordable": "UNKNOWN",
