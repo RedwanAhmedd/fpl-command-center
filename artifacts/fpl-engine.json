@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:10:50.801Z",
+  "generated_at": "2026-12-06T07:42:48.811Z",
   "captaincy": [
     {
       "id": 79,
@@ -42,7 +42,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-05T17:30:00Z"
       },
-      "score": 6.42,
+      "score": 6.44,
       "risk": "LOW",
       "rank": 3
     },
@@ -137,7 +137,7 @@
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 2.86,
+        "projected_edge": 2.85,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -182,7 +182,7 @@
         "in": [
           "Ajer"
         ],
-        "projected_edge": 1.98,
+        "projected_edge": 1.99,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -212,7 +212,7 @@
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 1.88,
+        "projected_edge": 1.87,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -242,7 +242,7 @@
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 1.83,
+        "projected_edge": 1.82,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -357,12 +357,12 @@
       {
         "transfers": 1,
         "out": [
-          "Mbeumo"
+          "Calafiori"
         ],
         "in": [
-          "Vuskovic"
+          "Bogle"
         ],
-        "projected_edge": 1.22,
+        "projected_edge": 1.21,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -372,10 +372,10 @@
       {
         "transfers": 1,
         "out": [
-          "Calafiori"
+          "Mbeumo"
         ],
         "in": [
-          "Bogle"
+          "Vuskovic"
         ],
         "projected_edge": 1.21,
         "affordable": "UNKNOWN",
