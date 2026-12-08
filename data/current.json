@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 815,
-    "overall_rank": 1454722,
+    "overall_rank": 1454720,
     "last_gw_points": 41,
-    "last_gw_rank": 7712630
+    "last_gw_rank": 7712606
   },
   "gameweek": {
     "id": 14,
@@ -78,11 +78,11 @@
       "news": "",
       "minutes": 1138,
       "total_points": 89,
-      "form": "4.0",
+      "form": "3.5",
       "xg": "3.26",
       "xa": "2.74",
       "xgi": "6.00",
-      "selected_by_percent": "52.3"
+      "selected_by_percent": "52.4"
     },
     {
       "id": 334,
@@ -122,7 +122,7 @@
       "xg": "1.26",
       "xa": "1.08",
       "xgi": "2.34",
-      "selected_by_percent": "41.9"
+      "selected_by_percent": "41.8"
     },
     {
       "id": 427,
@@ -142,7 +142,7 @@
       "xg": "5.50",
       "xa": "2.21",
       "xgi": "7.71",
-      "selected_by_percent": "13.3"
+      "selected_by_percent": "13.2"
     },
     {
       "id": 366,
@@ -158,11 +158,11 @@
       "news": "",
       "minutes": 1141,
       "total_points": 79,
-      "form": "9.2",
+      "form": "8.2",
       "xg": "2.83",
       "xa": "2.77",
       "xgi": "5.60",
-      "selected_by_percent": "33.4"
+      "selected_by_percent": "33.5"
     },
     {
       "id": 480,
@@ -182,7 +182,7 @@
       "xg": "4.85",
       "xa": "3.13",
       "xgi": "7.98",
-      "selected_by_percent": "14.1"
+      "selected_by_percent": "14.2"
     },
     {
       "id": 68,
@@ -198,7 +198,7 @@
       "news": "",
       "minutes": 1123,
       "total_points": 79,
-      "form": "4.8",
+      "form": "5.2",
       "xg": "4.82",
       "xa": "2.81",
       "xgi": "7.63",
@@ -222,7 +222,7 @@
       "xg": "4.22",
       "xa": "1.19",
       "xgi": "5.41",
-      "selected_by_percent": "33.3"
+      "selected_by_percent": "33.2"
     },
     {
       "id": 79,
@@ -238,7 +238,7 @@
       "news": "",
       "minutes": 1179,
       "total_points": 78,
-      "form": "5.2",
+      "form": "4.2",
       "xg": "5.95",
       "xa": "1.37",
       "xgi": "7.32",
@@ -298,11 +298,11 @@
       "news": "",
       "minutes": 1240,
       "total_points": 82,
-      "form": "4.4",
+      "form": "3.0",
       "xg": "3.70",
       "xa": "3.57",
       "xgi": "7.27",
-      "selected_by_percent": "48.1"
+      "selected_by_percent": "48.0"
     },
     {
       "id": 586,
@@ -1878,7 +1878,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-08T04:19:53.622Z",
+  "generated_at": "2026-12-08T16:38:23.118Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
