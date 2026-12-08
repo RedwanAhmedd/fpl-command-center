@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 815,
-    "overall_rank": 1454721,
+    "overall_rank": 1454722,
     "last_gw_points": 41,
-    "last_gw_rank": 7712773
+    "last_gw_rank": 7712630
   },
   "gameweek": {
     "id": 14,
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "26.6"
+      "selected_by_percent": "26.7"
     },
     {
       "id": 115,
@@ -118,11 +118,11 @@
       "news": "",
       "minutes": 962,
       "total_points": 60,
-      "form": "1.8",
+      "form": "0.8",
       "xg": "1.26",
       "xa": "1.08",
       "xgi": "2.34",
-      "selected_by_percent": "42.0"
+      "selected_by_percent": "41.9"
     },
     {
       "id": 427,
@@ -162,7 +162,7 @@
       "xg": "2.83",
       "xa": "2.77",
       "xgi": "5.60",
-      "selected_by_percent": "33.2"
+      "selected_by_percent": "33.4"
     },
     {
       "id": 480,
@@ -173,16 +173,16 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 7.9,
+      "price": 8,
       "status": "a",
       "news": "",
       "minutes": 1170,
       "total_points": 65,
-      "form": "6.2",
+      "form": "6.5",
       "xg": "4.85",
       "xa": "3.13",
       "xgi": "7.98",
-      "selected_by_percent": "14.0"
+      "selected_by_percent": "14.1"
     },
     {
       "id": 68,
@@ -202,7 +202,7 @@
       "xg": "4.82",
       "xa": "2.81",
       "xgi": "7.63",
-      "selected_by_percent": "38.1"
+      "selected_by_percent": "37.9"
     },
     {
       "id": 166,
@@ -222,7 +222,7 @@
       "xg": "4.22",
       "xa": "1.19",
       "xgi": "5.41",
-      "selected_by_percent": "33.4"
+      "selected_by_percent": "33.3"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "5.95",
       "xa": "1.37",
       "xgi": "7.32",
-      "selected_by_percent": "31.8"
+      "selected_by_percent": "31.7"
     },
     {
       "id": 411,
@@ -258,7 +258,7 @@
       "news": "",
       "minutes": 1249,
       "total_points": 95,
-      "form": "5.4",
+      "form": "6.2",
       "xg": "9.82",
       "xa": "1.01",
       "xgi": "10.83",
@@ -318,7 +318,7 @@
       "news": "",
       "minutes": 879,
       "total_points": 53,
-      "form": "4.4",
+      "form": "4.8",
       "xg": "0.70",
       "xa": "0.01",
       "xgi": "0.71",
@@ -1878,7 +1878,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-07T13:40:09.460Z",
+  "generated_at": "2026-12-08T04:27:03.688Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
