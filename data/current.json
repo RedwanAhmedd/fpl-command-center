@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 833,
-    "overall_rank": 1699474,
+    "overall_rank": 1697927,
     "last_gw_points": 18,
-    "last_gw_rank": 7841755
+    "last_gw_rank": 7836260
   },
   "gameweek": {
     "id": 15,
@@ -99,9 +99,9 @@
       "minutes": 1080,
       "total_points": 42,
       "form": "2.0",
-      "xg": "0.65",
+      "xg": "0.66",
       "xa": "0.25",
-      "xgi": "0.90",
+      "xgi": "0.91",
       "selected_by_percent": "0.4"
     },
     {
@@ -122,7 +122,7 @@
       "xg": "1.26",
       "xa": "1.08",
       "xgi": "2.34",
-      "selected_by_percent": "40.7"
+      "selected_by_percent": "40.6"
     },
     {
       "id": 124,
@@ -202,7 +202,7 @@
       "xg": "4.82",
       "xa": "2.81",
       "xgi": "7.63",
-      "selected_by_percent": "36.5"
+      "selected_by_percent": "36.6"
     },
     {
       "id": 166,
@@ -222,7 +222,7 @@
       "xg": "4.22",
       "xa": "1.19",
       "xgi": "5.41",
-      "selected_by_percent": "31.4"
+      "selected_by_percent": "31.3"
     },
     {
       "id": 79,
@@ -259,9 +259,9 @@
       "minutes": 1339,
       "total_points": 101,
       "form": "6.2",
-      "xg": "11.80",
+      "xg": "11.51",
       "xa": "1.03",
-      "xgi": "12.83",
+      "xgi": "12.54",
       "selected_by_percent": "77.6"
     },
     {
@@ -342,7 +342,7 @@
       "xg": "1.16",
       "xa": "0.33",
       "xgi": "1.49",
-      "selected_by_percent": "11.9"
+      "selected_by_percent": "12.0"
     }
   ],
   "bank": 2.4,
@@ -862,11 +862,11 @@
             },
             {
               "value": 2,
-              "element": 86
+              "element": 105
             },
             {
-              "value": 2,
-              "element": 105
+              "value": 1,
+              "element": 86
             }
           ],
           "h": []
@@ -875,16 +875,16 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 41,
+              "value": 42,
               "element": 82
             },
             {
               "value": 33,
-              "element": 86
+              "element": 105
             },
             {
-              "value": 33,
-              "element": 105
+              "value": 31,
+              "element": 86
             },
             {
               "value": 27,
@@ -911,7 +911,7 @@
               "element": 95
             },
             {
-              "value": 9,
+              "value": 13,
               "element": 98
             },
             {
@@ -962,7 +962,7 @@
             },
             {
               "value": 9,
-              "element": 266
+              "element": 271
             },
             {
               "value": 8,
@@ -970,7 +970,7 @@
             },
             {
               "value": 8,
-              "element": 271
+              "element": 266
             },
             {
               "value": 8,
@@ -989,11 +989,11 @@
               "element": 569
             },
             {
-              "value": 3,
+              "value": 2,
               "element": 253
             },
             {
-              "value": 1,
+              "value": 2,
               "element": 256
             },
             {
@@ -1014,7 +1014,7 @@
               "element": 565
             },
             {
-              "value": 10,
+              "value": 12,
               "element": 85
             },
             {
@@ -1030,6 +1030,10 @@
               "element": 86
             },
             {
+              "value": 7,
+              "element": 98
+            },
+            {
               "value": 6,
               "element": 106
             },
@@ -1042,11 +1046,7 @@
               "element": 97
             },
             {
-              "value": 5,
-              "element": 98
-            },
-            {
-              "value": 5,
+              "value": 4,
               "element": 102
             },
             {
@@ -1068,7 +1068,7 @@
               "element": 650
             },
             {
-              "value": 14,
+              "value": 13,
               "element": 256
             },
             {
@@ -1081,6 +1081,10 @@
             },
             {
               "value": 6,
+              "element": 254
+            },
+            {
+              "value": 6,
               "element": 255
             },
             {
@@ -1090,10 +1094,6 @@
             {
               "value": 6,
               "element": 580
-            },
-            {
-              "value": 5,
-              "element": 254
             },
             {
               "value": 4,
@@ -1961,17 +1961,13 @@
               "element": 40
             },
             {
-              "value": 2,
+              "value": 1,
               "element": 156
             }
           ],
           "h": [
             {
-              "value": 1,
-              "element": 400
-            },
-            {
-              "value": 1,
+              "value": 3,
               "element": 481
             }
           ]
@@ -1993,18 +1989,18 @@
             },
             {
               "value": 19,
-              "element": 161
+              "element": 159
             },
             {
-              "value": 18,
-              "element": 159
+              "value": 19,
+              "element": 161
             },
             {
               "value": 10,
               "element": 28
             },
             {
-              "value": 8,
+              "value": 10,
               "element": 151
             },
             {
@@ -2013,15 +2009,15 @@
             },
             {
               "value": 4,
+              "element": 152
+            },
+            {
+              "value": 4,
               "element": 157
             },
             {
               "value": 3,
               "element": 136
-            },
-            {
-              "value": 3,
-              "element": 152
             },
             {
               "value": 3,
@@ -2042,23 +2038,23 @@
           ],
           "h": [
             {
+              "value": 32,
+              "element": 481
+            },
+            {
               "value": 30,
               "element": 400
             },
             {
-              "value": 30,
-              "element": 481
-            },
-            {
               "value": 29,
-              "element": 411
-            },
-            {
-              "value": 28,
               "element": 237
             },
             {
-              "value": 25,
+              "value": 26,
+              "element": 411
+            },
+            {
+              "value": 22,
               "element": 155
             },
             {
@@ -2070,7 +2066,7 @@
               "element": 393
             },
             {
-              "value": 6,
+              "value": 5,
               "element": 388
             },
             {
@@ -2099,19 +2095,19 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 15,
+              "value": 14,
               "element": 161
             },
             {
               "value": 12,
-              "element": 159
-            },
-            {
-              "value": 11,
               "element": 151
             },
             {
-              "value": 9,
+              "value": 11,
+              "element": 159
+            },
+            {
+              "value": 10,
               "element": 40
             },
             {
@@ -2153,7 +2149,7 @@
           ],
           "h": [
             {
-              "value": 16,
+              "value": 15,
               "element": 155
             },
             {
@@ -3264,7 +3260,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-13T00:01:41.870Z",
+  "generated_at": "2026-12-13T13:20:06.566Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
