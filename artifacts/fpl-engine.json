@@ -1,78 +1,78 @@
 {
-  "generated_at": "2026-12-14T14:21:35.648Z",
+  "generated_at": "2026-12-15T12:02:41.270Z",
   "captaincy": [
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "status": "a",
-      "next_fixture": {
-        "gw": 15,
-        "opponent": "COV",
-        "venue": "A",
-        "difficulty": 2,
-        "kickoff": "2026-12-13T16:30:00Z"
-      },
-      "score": 6.96,
-      "risk": "LOW",
-      "rank": 1
-    },
     {
       "id": 411,
       "name": "Haaland",
       "status": "a",
       "next_fixture": {
-        "gw": 15,
-        "opponent": "CHE",
-        "venue": "H",
-        "difficulty": 4,
-        "kickoff": "2026-12-12T17:30:00Z"
-      },
-      "score": 6.64,
-      "risk": "LOW",
-      "rank": 2
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "status": "a",
-      "next_fixture": {
-        "gw": 15,
-        "opponent": "LEE",
+        "gw": 16,
+        "opponent": "HUL",
         "venue": "H",
         "difficulty": 3,
-        "kickoff": "2026-12-12T15:00:00Z"
+        "kickoff": "2026-12-19T15:00:00Z"
       },
-      "score": 6.31,
+      "score": 7.72,
       "risk": "LOW",
-      "rank": 3
+      "rank": 1
     },
     {
       "id": 124,
       "name": "Groß",
       "status": "a",
       "next_fixture": {
-        "gw": 15,
-        "opponent": "EVE",
+        "gw": 16,
+        "opponent": "IPS",
+        "venue": "H",
+        "difficulty": 2,
+        "kickoff": "2026-12-20T14:00:00Z"
+      },
+      "score": 6.9,
+      "risk": "LOW",
+      "rank": 2
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "status": "a",
+      "next_fixture": {
+        "gw": 16,
+        "opponent": "COV",
+        "venue": "H",
+        "difficulty": 2,
+        "kickoff": "2026-12-19T15:00:00Z"
+      },
+      "score": 6.46,
+      "risk": "LOW",
+      "rank": 3
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "status": "a",
+      "next_fixture": {
+        "gw": 16,
+        "opponent": "TOT",
         "venue": "H",
         "difficulty": 3,
-        "kickoff": "2026-12-13T14:00:00Z"
+        "kickoff": "2026-12-19T17:30:00Z"
       },
-      "score": 6,
+      "score": 6.31,
       "risk": "LOW",
       "rank": 4
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
+      "id": 115,
+      "name": "De Cuyper",
       "status": "a",
       "next_fixture": {
-        "gw": 15,
-        "opponent": "SUN",
-        "venue": "A",
-        "difficulty": 3,
-        "kickoff": "2026-12-13T14:00:00Z"
+        "gw": 16,
+        "opponent": "IPS",
+        "venue": "H",
+        "difficulty": 2,
+        "kickoff": "2026-12-20T14:00:00Z"
       },
-      "score": 5.76,
+      "score": 6.07,
       "risk": "LOW",
       "rank": 5
     }
@@ -90,9 +90,9 @@
           "Forster"
         ],
         "in": [
-          "Kelleher"
+          "Tzolakis"
         ],
-        "projected_edge": 4.3,
+        "projected_edge": 4.44,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -105,9 +105,9 @@
           "Forster"
         ],
         "in": [
-          "Tzolakis"
+          "Kelleher"
         ],
-        "projected_edge": 3.96,
+        "projected_edge": 4.2,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -122,7 +122,7 @@
         "in": [
           "Trafford"
         ],
-        "projected_edge": 3.95,
+        "projected_edge": 3.94,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -137,7 +137,7 @@
         "in": [
           "Hill"
         ],
-        "projected_edge": 2.49,
+        "projected_edge": 2.98,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -152,7 +152,7 @@
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 2.12,
+        "projected_edge": 2.37,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -167,22 +167,7 @@
         "in": [
           "O'Nien"
         ],
-        "projected_edge": 2.04,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Affengruber"
-        ],
-        "in": [
-          "Hume"
-        ],
-        "projected_edge": 1.72,
+        "projected_edge": 1.96,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -197,7 +182,7 @@
         "in": [
           "Hall"
         ],
-        "projected_edge": 1.62,
+        "projected_edge": 1.85,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -212,7 +197,22 @@
         "in": [
           "Hill"
         ],
-        "projected_edge": 1.55,
+        "projected_edge": 1.75,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Ajayi"
+        ],
+        "projected_edge": 1.67,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -227,7 +227,7 @@
         "in": [
           "Elvedi"
         ],
-        "projected_edge": 1.53,
+        "projected_edge": 1.65,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -237,27 +237,12 @@
       {
         "transfers": 1,
         "out": [
-          "Mendy"
+          "Mbeumo"
         ],
         "in": [
-          "Hill"
+          "Ødegaard"
         ],
-        "projected_edge": 1.45,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Affengruber"
-        ],
-        "in": [
-          "Van den Berg"
-        ],
-        "projected_edge": 1.37,
+        "projected_edge": 1.49,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -272,7 +257,52 @@
         "in": [
           "Barnes"
         ],
-        "projected_edge": 1.29,
+        "projected_edge": 1.44,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Mendy"
+        ],
+        "in": [
+          "Hill"
+        ],
+        "projected_edge": 1.42,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Thiaw"
+        ],
+        "projected_edge": 1.41,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Van den Berg"
+        ],
+        "projected_edge": 1.41,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -297,12 +327,27 @@
       {
         "transfers": 1,
         "out": [
+          "Calafiori"
+        ],
+        "in": [
+          "Vuskovic"
+        ],
+        "projected_edge": 1.14,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
           "Mbeumo"
         ],
         "in": [
-          "Ødegaard"
+          "Neto"
         ],
-        "projected_edge": 1.22,
+        "projected_edge": 1.05,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -312,12 +357,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Muharemović"
         ],
         "in": [
-          "Thiaw"
+          "Hill"
         ],
-        "projected_edge": 1.19,
+        "projected_edge": 0.99,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -327,57 +372,12 @@
       {
         "transfers": 1,
         "out": [
-          "Calafiori"
+          "Mbeumo"
         ],
         "in": [
-          "Vuskovic"
+          "Rogers"
         ],
-        "projected_edge": 1.18,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Calafiori"
-        ],
-        "in": [
-          "O'Nien"
-        ],
-        "projected_edge": 1.1,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Mendy"
-        ],
-        "in": [
-          "Vuskovic"
-        ],
-        "projected_edge": 1.08,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Mendy"
-        ],
-        "in": [
-          "O'Nien"
-        ],
-        "projected_edge": 1,
+        "projected_edge": 0.95,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
