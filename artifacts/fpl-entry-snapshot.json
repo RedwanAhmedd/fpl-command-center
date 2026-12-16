@@ -11,21 +11,21 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 878,
-    "overall_rank": 1465289,
+    "overall_rank": 1465288,
     "last_gw_points": 63,
-    "last_gw_rank": 3616076
+    "last_gw_rank": 3616048
   },
   "gameweek": {
     "id": 15,
     "name": "Gameweek 15",
     "deadline": "2026-12-12T13:30:00Z",
-    "finished": false,
+    "finished": true,
     "current_official_event": 15
   },
   "gw_stats": {
     "points": 63,
     "total_points": 878,
-    "overall_rank": 1369811,
+    "overall_rank": 1465288,
     "rank": 3616076,
     "rank_sort": 3629281,
     "event_transfers": 0,
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "27.6"
+      "selected_by_percent": "27.7"
     },
     {
       "id": 115,
@@ -142,7 +142,7 @@
       "xg": "4.51",
       "xa": "3.64",
       "xgi": "8.15",
-      "selected_by_percent": "48.4"
+      "selected_by_percent": "48.6"
     },
     {
       "id": 366,
@@ -162,7 +162,7 @@
       "xg": "3.28",
       "xa": "3.73",
       "xgi": "7.01",
-      "selected_by_percent": "36.4"
+      "selected_by_percent": "36.5"
     },
     {
       "id": 480,
@@ -182,7 +182,7 @@
       "xg": "5.06",
       "xa": "3.34",
       "xgi": "8.40",
-      "selected_by_percent": "16.2"
+      "selected_by_percent": "16.1"
     },
     {
       "id": 68,
@@ -202,7 +202,7 @@
       "xg": "4.82",
       "xa": "2.85",
       "xgi": "7.67",
-      "selected_by_percent": "36.8"
+      "selected_by_percent": "36.9"
     },
     {
       "id": 166,
@@ -242,7 +242,7 @@
       "xg": "6.07",
       "xa": "1.38",
       "xgi": "7.45",
-      "selected_by_percent": "31.1"
+      "selected_by_percent": "31.3"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "6.62",
       "xa": "2.28",
       "xgi": "8.90",
-      "selected_by_percent": "12.4"
+      "selected_by_percent": "12.3"
     },
     {
       "id": 586,
@@ -342,7 +342,7 @@
       "xg": "1.16",
       "xa": "0.33",
       "xgi": "1.49",
-      "selected_by_percent": "13.0"
+      "selected_by_percent": "13.2"
     }
   ],
   "bank": 2.4,
@@ -577,9 +577,9 @@
       "total_points": 878,
       "rank": 3616076,
       "rank_sort": 3629281,
-      "overall_rank": 1369811,
+      "overall_rank": 1465288,
       "percentile_rank": 35,
-      "overall_rank_percentage": "12",
+      "overall_rank_percentage": "13",
       "bank": 24,
       "value": 1029,
       "event_transfers": 0,
@@ -1893,7 +1893,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-15T12:02:41.015Z",
+  "generated_at": "2026-12-16T05:59:09.826Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
