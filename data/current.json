@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 878,
-    "overall_rank": 1465288,
+    "overall_rank": 1465290,
     "last_gw_points": 63,
-    "last_gw_rank": 3615981
+    "last_gw_rank": 3615962
   },
   "gameweek": {
     "id": 15,
@@ -162,7 +162,7 @@
       "xg": "3.28",
       "xa": "3.73",
       "xgi": "7.01",
-      "selected_by_percent": "36.5"
+      "selected_by_percent": "36.6"
     },
     {
       "id": 480,
@@ -182,7 +182,7 @@
       "xg": "5.06",
       "xa": "3.34",
       "xgi": "8.40",
-      "selected_by_percent": "16.1"
+      "selected_by_percent": "16.0"
     },
     {
       "id": 68,
@@ -242,7 +242,7 @@
       "xg": "6.07",
       "xa": "1.38",
       "xgi": "7.45",
-      "selected_by_percent": "31.6"
+      "selected_by_percent": "31.7"
     },
     {
       "id": 411,
@@ -342,7 +342,7 @@
       "xg": "1.16",
       "xa": "0.33",
       "xgi": "1.49",
-      "selected_by_percent": "13.4"
+      "selected_by_percent": "13.5"
     }
   ],
   "bank": 2.4,
@@ -1893,7 +1893,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-17T14:20:13.773Z",
+  "generated_at": "2026-12-17T19:42:38.872Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
