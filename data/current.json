@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 878,
-    "overall_rank": 1465290,
+    "overall_rank": 1465291,
     "last_gw_points": 63,
-    "last_gw_rank": 3615962
+    "last_gw_rank": 3615963
   },
   "gameweek": {
     "id": 15,
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "27.7"
+      "selected_by_percent": "27.8"
     },
     {
       "id": 115,
@@ -142,7 +142,7 @@
       "xg": "4.51",
       "xa": "3.64",
       "xgi": "8.15",
-      "selected_by_percent": "48.8"
+      "selected_by_percent": "48.9"
     },
     {
       "id": 366,
@@ -202,7 +202,7 @@
       "xg": "4.82",
       "xa": "2.85",
       "xgi": "7.67",
-      "selected_by_percent": "37.1"
+      "selected_by_percent": "37.2"
     },
     {
       "id": 166,
@@ -222,7 +222,7 @@
       "xg": "6.46",
       "xa": "1.22",
       "xgi": "7.68",
-      "selected_by_percent": "31.6"
+      "selected_by_percent": "31.5"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "6.07",
       "xa": "1.38",
       "xgi": "7.45",
-      "selected_by_percent": "31.7"
+      "selected_by_percent": "31.8"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "6.62",
       "xa": "2.28",
       "xgi": "8.90",
-      "selected_by_percent": "12.2"
+      "selected_by_percent": "12.1"
     },
     {
       "id": 586,
@@ -342,7 +342,7 @@
       "xg": "1.16",
       "xa": "0.33",
       "xgi": "1.49",
-      "selected_by_percent": "13.5"
+      "selected_by_percent": "13.6"
     }
   ],
   "bank": 2.4,
@@ -1893,7 +1893,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-17T19:42:38.872Z",
+  "generated_at": "2026-12-17T23:36:02.140Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
