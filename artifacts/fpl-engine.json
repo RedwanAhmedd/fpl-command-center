@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:45:07.029Z",
+  "generated_at": "2026-12-18T17:44:15.340Z",
   "captaincy": [
     {
       "id": 411,
@@ -192,6 +192,21 @@
       {
         "transfers": 1,
         "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Ajer"
+        ],
+        "projected_edge": 1.79,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
           "Calafiori"
         ],
         "in": [
@@ -363,21 +378,6 @@
           "Hill"
         ],
         "projected_edge": 0.99,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Mbeumo"
-        ],
-        "in": [
-          "Rogers"
-        ],
-        "projected_edge": 0.95,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
