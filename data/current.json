@@ -13,7 +13,7 @@
     "overall_points": 878,
     "overall_rank": 1465291,
     "last_gw_points": 63,
-    "last_gw_rank": 3615963
+    "last_gw_rank": 3615962
   },
   "gameweek": {
     "id": 15,
@@ -1893,7 +1893,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-17T23:36:02.140Z",
+  "generated_at": "2026-12-18T05:13:57.383Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
