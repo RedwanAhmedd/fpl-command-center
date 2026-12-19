@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 928,
-    "overall_rank": 1442457,
+    "overall_rank": 1442466,
     "last_gw_points": 50,
-    "last_gw_rank": 2873763
+    "last_gw_rank": 2874283
   },
   "gameweek": {
     "id": 16,
@@ -23,14 +23,14 @@
     "current_official_event": 16
   },
   "gw_stats": {
-    "points": 0,
-    "total_points": 878,
-    "overall_rank": 1465288,
-    "rank": null,
-    "rank_sort": null,
+    "points": 50,
+    "total_points": 928,
+    "overall_rank": 1442456,
+    "rank": 2873763,
+    "rank_sort": 2878510,
     "event_transfers": 2,
     "event_transfers_cost": 0,
-    "points_on_bench": 0,
+    "points_on_bench": 1,
     "bank": 1.2,
     "value": 103
   },
@@ -122,7 +122,7 @@
       "xg": "1.18",
       "xa": "0.41",
       "xgi": "1.59",
-      "selected_by_percent": "14.5"
+      "selected_by_percent": "14.6"
     },
     {
       "id": 124,
@@ -199,10 +199,10 @@
       "minutes": 1274,
       "total_points": 84,
       "form": "4.3",
-      "xg": "4.96",
-      "xa": "3.01",
-      "xgi": "7.97",
-      "selected_by_percent": "37.6"
+      "xg": "4.93",
+      "xa": "2.99",
+      "xgi": "7.92",
+      "selected_by_percent": "37.5"
     },
     {
       "id": 106,
@@ -242,7 +242,7 @@
       "xg": "6.11",
       "xa": "1.42",
       "xgi": "7.53",
-      "selected_by_percent": "32.9"
+      "selected_by_percent": "32.8"
     },
     {
       "id": 411,
@@ -588,18 +588,18 @@
     },
     {
       "event": 16,
-      "points": 0,
-      "total_points": 878,
-      "rank": null,
-      "rank_sort": null,
-      "overall_rank": 1465288,
-      "percentile_rank": null,
-      "overall_rank_percentage": null,
+      "points": 50,
+      "total_points": 928,
+      "rank": 2873763,
+      "rank_sort": 2878510,
+      "overall_rank": 1442456,
+      "percentile_rank": 30,
+      "overall_rank_percentage": "13",
       "bank": 12,
       "value": 1030,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 0
+      "points_on_bench": 1
     }
   ],
   "transfers": [
@@ -1299,6 +1299,10 @@
           "h": [
             {
               "value": 2,
+              "element": 73
+            },
+            {
+              "value": 2,
               "element": 566
             }
           ]
@@ -1335,7 +1339,7 @@
               "element": 91
             },
             {
-              "value": 8,
+              "value": 10,
               "element": 173
             },
             {
@@ -1343,16 +1347,12 @@
               "element": 175
             },
             {
-              "value": 4,
-              "element": 104
-            },
-            {
-              "value": 4,
+              "value": 5,
               "element": 194
             },
             {
               "value": 4,
-              "element": 599
+              "element": 104
             },
             {
               "value": 3,
@@ -1360,10 +1360,18 @@
             },
             {
               "value": 3,
+              "element": 599
+            },
+            {
+              "value": 3,
               "element": 655
             }
           ],
           "h": [
+            {
+              "value": 24,
+              "element": 73
+            },
             {
               "value": 24,
               "element": 566
@@ -1374,15 +1382,11 @@
             },
             {
               "value": 23,
-              "element": 73
+              "element": 70
             },
             {
               "value": 21,
               "element": 60
-            },
-            {
-              "value": 21,
-              "element": 70
             },
             {
               "value": 16,
@@ -1390,11 +1394,11 @@
             },
             {
               "value": 14,
-              "element": 61
+              "element": 77
             },
             {
-              "value": 14,
-              "element": 77
+              "value": 13,
+              "element": 61
             },
             {
               "value": 13,
@@ -1434,7 +1438,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 18,
+              "value": 19,
               "element": 173
             },
             {
@@ -1492,7 +1496,7 @@
               "element": 69
             },
             {
-              "value": 5,
+              "value": 6,
               "element": 61
             },
             {
@@ -3738,7 +3742,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-19T20:14:13.095Z",
+  "generated_at": "2026-12-19T23:00:22.988Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,

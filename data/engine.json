@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:14:13.404Z",
+  "generated_at": "2026-12-19T23:00:23.326Z",
   "captaincy": [
     {
       "id": 411,
@@ -57,7 +57,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-19T15:00:00Z"
       },
-      "score": 6.31,
+      "score": 6.3,
       "risk": "LOW",
       "rank": 4
     },
@@ -167,7 +167,7 @@
         "in": [
           "Silva"
         ],
-        "projected_edge": 2.67,
+        "projected_edge": 2.66,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -257,7 +257,7 @@
         "in": [
           "Rudoni"
         ],
-        "projected_edge": 1.81,
+        "projected_edge": 1.8,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
