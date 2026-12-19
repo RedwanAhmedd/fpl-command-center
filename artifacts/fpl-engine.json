@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:08:38.983Z",
+  "generated_at": "2026-12-19T23:54:28.483Z",
   "captaincy": [
     {
       "id": 411,
@@ -57,7 +57,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-19T15:00:00Z"
       },
-      "score": 6.31,
+      "score": 6.3,
       "risk": "LOW",
       "rank": 4
     },
@@ -152,7 +152,7 @@
         "in": [
           "Calvert-Lewin"
         ],
-        "projected_edge": 2.81,
+        "projected_edge": 2.84,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -167,7 +167,7 @@
         "in": [
           "Silva"
         ],
-        "projected_edge": 2.67,
+        "projected_edge": 2.66,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -182,7 +182,7 @@
         "in": [
           "Bogle"
         ],
-        "projected_edge": 2.47,
+        "projected_edge": 2.48,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -257,7 +257,7 @@
         "in": [
           "Rudoni"
         ],
-        "projected_edge": 1.81,
+        "projected_edge": 1.8,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -332,7 +332,7 @@
         "in": [
           "Elvedi"
         ],
-        "projected_edge": 1.66,
+        "projected_edge": 1.68,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -362,7 +362,7 @@
         "in": [
           "Calvert-Lewin"
         ],
-        "projected_edge": 1.58,
+        "projected_edge": 1.61,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
