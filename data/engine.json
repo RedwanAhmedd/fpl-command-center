@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:01:41.426Z",
+  "generated_at": "2026-12-20T14:29:29.507Z",
   "captaincy": [
     {
       "id": 411,
@@ -27,7 +27,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-20T14:00:00Z"
       },
-      "score": 6.66,
+      "score": 6.59,
       "risk": "LOW",
       "rank": 2
     },
@@ -62,17 +62,17 @@
       "rank": 4
     },
     {
-      "id": 115,
-      "name": "De Cuyper",
+      "id": 79,
+      "name": "Evanilson",
       "status": "a",
       "next_fixture": {
         "gw": 16,
-        "opponent": "IPS",
+        "opponent": "COV",
         "venue": "H",
         "difficulty": 2,
-        "kickoff": "2026-12-20T14:00:00Z"
+        "kickoff": "2026-12-19T15:00:00Z"
       },
-      "score": 5.9,
+      "score": 5.87,
       "risk": "LOW",
       "rank": 5
     }
@@ -210,9 +210,9 @@
           "Affengruber"
         ],
         "in": [
-          "Vuskovic"
+          "Hall"
         ],
-        "projected_edge": 2.22,
+        "projected_edge": 2.1,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -225,7 +225,7 @@
           "Affengruber"
         ],
         "in": [
-          "Hall"
+          "Vuskovic"
         ],
         "projected_edge": 2.1,
         "affordable": "UNKNOWN",
@@ -300,21 +300,6 @@
           "Affengruber"
         ],
         "in": [
-          "O'Nien"
-        ],
-        "projected_edge": 1.73,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Affengruber"
-        ],
-        "in": [
           "Elvedi"
         ],
         "projected_edge": 1.68,
@@ -333,6 +318,21 @@
           "Ajer"
         ],
         "projected_edge": 1.64,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "O'Nien"
+        ],
+        "projected_edge": 1.62,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
