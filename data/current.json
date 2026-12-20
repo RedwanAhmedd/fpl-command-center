@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 958,
-    "overall_rank": 1416055,
+    "overall_rank": 1410920,
     "last_gw_points": 80,
-    "last_gw_rank": 2453440
+    "last_gw_rank": 2423712
   },
   "gameweek": {
     "id": 16,
@@ -23,14 +23,14 @@
     "current_official_event": 16
   },
   "gw_stats": {
-    "points": 50,
-    "total_points": 928,
-    "overall_rank": 1442456,
-    "rank": 2873763,
-    "rank_sort": 2878510,
+    "points": 80,
+    "total_points": 958,
+    "overall_rank": 1416055,
+    "rank": 2453439,
+    "rank_sort": 2458484,
     "event_transfers": 2,
     "event_transfers_cost": 0,
-    "points_on_bench": 1,
+    "points_on_bench": 6,
     "bank": 1.2,
     "value": 103
   },
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "28.2"
+      "selected_by_percent": "28.3"
     },
     {
       "id": 115,
@@ -79,10 +79,10 @@
       "minutes": 1314,
       "total_points": 105,
       "form": "5.0",
-      "xg": "3.97",
+      "xg": "4.04",
       "xa": "3.15",
-      "xgi": "7.12",
-      "selected_by_percent": "54.4"
+      "xgi": "7.19",
+      "selected_by_percent": "54.5"
     },
     {
       "id": 650,
@@ -122,7 +122,7 @@
       "xg": "1.18",
       "xa": "0.41",
       "xgi": "1.59",
-      "selected_by_percent": "14.8"
+      "selected_by_percent": "14.9"
     },
     {
       "id": 124,
@@ -139,9 +139,9 @@
       "minutes": 1420,
       "total_points": 100,
       "form": "5.0",
-      "xg": "4.56",
-      "xa": "4.28",
-      "xgi": "8.84",
+      "xg": "4.57",
+      "xa": "4.29",
+      "xgi": "8.86",
       "selected_by_percent": "49.7"
     },
     {
@@ -162,7 +162,7 @@
       "xg": "3.92",
       "xa": "2.16",
       "xgi": "6.08",
-      "selected_by_percent": "42.1"
+      "selected_by_percent": "42.2"
     },
     {
       "id": 366,
@@ -182,7 +182,7 @@
       "xg": "3.52",
       "xa": "3.87",
       "xgi": "7.39",
-      "selected_by_percent": "37.1"
+      "selected_by_percent": "37.2"
     },
     {
       "id": 68,
@@ -202,7 +202,7 @@
       "xg": "4.93",
       "xa": "2.99",
       "xgi": "7.92",
-      "selected_by_percent": "37.0"
+      "selected_by_percent": "36.8"
     },
     {
       "id": 106,
@@ -242,7 +242,7 @@
       "xg": "6.11",
       "xa": "1.42",
       "xgi": "7.53",
-      "selected_by_percent": "32.2"
+      "selected_by_percent": "32.0"
     },
     {
       "id": 411,
@@ -282,7 +282,7 @@
       "xg": "0.00",
       "xa": "0.00",
       "xgi": "0.00",
-      "selected_by_percent": "2.9"
+      "selected_by_percent": "2.8"
     },
     {
       "id": 8,
@@ -302,7 +302,7 @@
       "xg": "1.26",
       "xa": "1.12",
       "xgi": "2.38",
-      "selected_by_percent": "39.9"
+      "selected_by_percent": "39.6"
     },
     {
       "id": 480,
@@ -317,12 +317,12 @@
       "status": "a",
       "news": "",
       "minutes": 1350,
-      "total_points": 70,
-      "form": "5.2",
-      "xg": "5.13",
-      "xa": "4.01",
-      "xgi": "9.14",
-      "selected_by_percent": "15.6"
+      "total_points": 69,
+      "form": "5.0",
+      "xg": "5.12",
+      "xa": "3.67",
+      "xgi": "8.79",
+      "selected_by_percent": "15.5"
     },
     {
       "id": 586,
@@ -588,18 +588,18 @@
     },
     {
       "event": 16,
-      "points": 50,
-      "total_points": 928,
-      "rank": 2873763,
-      "rank_sort": 2878510,
-      "overall_rank": 1442456,
-      "percentile_rank": 30,
-      "overall_rank_percentage": "13",
+      "points": 80,
+      "total_points": 958,
+      "rank": 2453439,
+      "rank_sort": 2458484,
+      "overall_rank": 1416055,
+      "percentile_rank": 25,
+      "overall_rank_percentage": "12",
       "bank": 12,
       "value": 1030,
       "event_transfers": 2,
       "event_transfers_cost": 0,
-      "points_on_bench": 1
+      "points_on_bench": 6
     }
   ],
   "transfers": [
@@ -2823,24 +2823,24 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 13,
-              "element": 571
+              "value": 14,
+              "element": 310
             },
             {
-              "value": 12,
-              "element": 310
+              "value": 13,
+              "element": 571
             },
             {
               "value": 11,
               "element": 591
             },
             {
-              "value": 8,
-              "element": 300
+              "value": 9,
+              "element": 315
             },
             {
               "value": 8,
-              "element": 315
+              "element": 300
             },
             {
               "value": 7,
@@ -2875,7 +2875,7 @@
               "element": 259
             },
             {
-              "value": -3,
+              "value": -4,
               "element": 304
             },
             {
@@ -2901,7 +2901,7 @@
               "element": 109
             },
             {
-              "value": 38,
+              "value": 39,
               "element": 114
             },
             {
@@ -2909,11 +2909,11 @@
               "element": 124
             },
             {
-              "value": 30,
+              "value": 31,
               "element": 113
             },
             {
-              "value": 28,
+              "value": 30,
               "element": 504
             },
             {
@@ -2925,7 +2925,7 @@
               "element": 122
             },
             {
-              "value": 21,
+              "value": 23,
               "element": 328
             },
             {
@@ -2970,11 +2970,11 @@
               "element": 259
             },
             {
-              "value": 12,
+              "value": 11,
               "element": 304
             },
             {
-              "value": 7,
+              "value": 9,
               "element": 310
             },
             {
@@ -3024,8 +3024,12 @@
               "element": 328
             },
             {
-              "value": 6,
+              "value": 7,
               "element": 114
+            },
+            {
+              "value": 7,
+              "element": 639
             },
             {
               "value": 6,
@@ -3033,10 +3037,6 @@
             },
             {
               "value": 6,
-              "element": 639
-            },
-            {
-              "value": 5,
               "element": 504
             },
             {
@@ -3213,10 +3213,6 @@
             {
               "value": 2,
               "element": 488
-            },
-            {
-              "value": 1,
-              "element": 480
             }
           ]
         },
@@ -3240,7 +3236,7 @@
               "element": 236
             },
             {
-              "value": 13,
+              "value": 14,
               "element": 238
             },
             {
@@ -3248,8 +3244,12 @@
               "element": 233
             },
             {
-              "value": 10,
+              "value": 11,
               "element": 230
+            },
+            {
+              "value": 6,
+              "element": 242
             },
             {
               "value": 6,
@@ -3261,15 +3261,11 @@
             },
             {
               "value": 5,
-              "element": 242
-            },
-            {
-              "value": 5,
               "element": 245
             },
             {
-              "value": 4,
-              "element": 246
+              "value": 3,
+              "element": 232
             },
             {
               "value": 2,
@@ -3277,11 +3273,7 @@
             },
             {
               "value": 2,
-              "element": 232
-            },
-            {
-              "value": 1,
-              "element": 249
+              "element": 246
             }
           ],
           "h": [
@@ -3294,19 +3286,19 @@
               "element": 488
             },
             {
-              "value": 28,
+              "value": 27,
               "element": 480
             },
             {
-              "value": 24,
+              "value": 25,
               "element": 483
             },
             {
-              "value": 22,
+              "value": 23,
               "element": 471
             },
             {
-              "value": 19,
+              "value": 21,
               "element": 558
             },
             {
@@ -3409,15 +3401,15 @@
               "element": 201
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 558
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 581
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 471
             },
             {
@@ -3651,7 +3643,7 @@
           ],
           "h": [
             {
-              "value": 31,
+              "value": 28,
               "element": 534
             },
             {
@@ -3663,7 +3655,7 @@
               "element": 533
             },
             {
-              "value": 15,
+              "value": 17,
               "element": 613
             },
             {
@@ -3687,12 +3679,12 @@
               "element": 536
             },
             {
-              "value": 6,
-              "element": 551
+              "value": 5,
+              "element": 550
             },
             {
               "value": 5,
-              "element": 550
+              "element": 551
             },
             {
               "value": 3,
@@ -3774,7 +3766,7 @@
               "element": 613
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 539
             },
             {
@@ -3790,16 +3782,16 @@
               "element": 668
             },
             {
-              "value": 4,
-              "element": 543
-            },
-            {
-              "value": 4,
+              "value": 5,
               "element": 551
             },
             {
               "value": 3,
               "element": 534
+            },
+            {
+              "value": 3,
+              "element": 543
             },
             {
               "value": 2,
@@ -5171,7 +5163,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-20T19:17:40.626Z",
+  "generated_at": "2026-12-20T23:28:57.657Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
