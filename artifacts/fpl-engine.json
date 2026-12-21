@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:22:21.389Z",
+  "generated_at": "2026-12-21T00:27:33.762Z",
   "captaincy": [
     {
       "id": 411,
@@ -27,7 +27,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-20T14:00:00Z"
       },
-      "score": 7.32,
+      "score": 7.33,
       "risk": "LOW",
       "rank": 2
     },
@@ -42,7 +42,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-20T14:00:00Z"
       },
-      "score": 7.16,
+      "score": 7.17,
       "risk": "LOW",
       "rank": 3
     },
@@ -182,7 +182,7 @@
         "in": [
           "Gomez"
         ],
-        "projected_edge": 2.69,
+        "projected_edge": 2.67,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -255,9 +255,9 @@
           "Affengruber"
         ],
         "in": [
-          "Hume"
+          "Hall"
         ],
-        "projected_edge": 2.11,
+        "projected_edge": 2.1,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -270,7 +270,7 @@
           "Affengruber"
         ],
         "in": [
-          "Hall"
+          "Hume"
         ],
         "projected_edge": 2.1,
         "affordable": "UNKNOWN",
