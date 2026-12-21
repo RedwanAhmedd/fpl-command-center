@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:28:57.919Z",
+  "generated_at": "2026-12-21T05:29:31.246Z",
   "captaincy": [
     {
       "id": 411,
@@ -137,7 +137,7 @@
         "in": [
           "B.Fernandes"
         ],
-        "projected_edge": 3.37,
+        "projected_edge": 3.41,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -242,7 +242,7 @@
         "in": [
           "Ødegaard"
         ],
-        "projected_edge": 2.28,
+        "projected_edge": 2.29,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -357,12 +357,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Rogers"
         ],
         "in": [
-          "O'Nien"
+          "B.Fernandes"
         ],
-        "projected_edge": 1.62,
+        "projected_edge": 1.64,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -372,12 +372,12 @@
       {
         "transfers": 1,
         "out": [
-          "Evanilson"
+          "Affengruber"
         ],
         "in": [
-          "Calvert-Lewin"
+          "O'Nien"
         ],
-        "projected_edge": 1.61,
+        "projected_edge": 1.62,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
