@@ -2,19 +2,19 @@
   "source": "Official FPL entry history, event picks and event live endpoints",
   "status": "verified_official",
   "entry_id": 1169933,
-  "generated_at": "2026-12-22T10:23:21.768Z",
-  "gameweek": 15,
+  "generated_at": "2026-12-22T19:24:21.432Z",
+  "gameweek": 16,
   "finished": true,
-  "deadline_utc": "2026-12-12T13:30:00Z",
-  "points": 63,
-  "total_points": 878,
-  "overall_rank": 1465288,
-  "previous_rank": 1454720,
-  "rank_change": -10568,
-  "bench_points_official": 22,
-  "transfer_count": 0,
+  "deadline_utc": "2026-12-19T11:00:00Z",
+  "points": 82,
+  "total_points": 960,
+  "overall_rank": 1491705,
+  "previous_rank": 1465288,
+  "rank_change": -26417,
+  "bench_points_official": 5,
+  "transfer_count": 2,
   "transfer_cost": 0,
-  "bank_after_gw": 2.4,
+  "bank_after_gw": 1.2,
   "captain": {
     "id": 411,
     "name": "Haaland",
@@ -22,12 +22,12 @@
     "multiplier": 2,
     "captain": true,
     "vice": false,
-    "raw_points": 6,
-    "counted_points": 12,
+    "raw_points": 13,
+    "counted_points": 26,
     "minutes": 90,
     "explain": [
       {
-        "fixture": 149,
+        "fixture": 158,
         "stats": [
           {
             "identifier": "minutes",
@@ -37,8 +37,14 @@
           },
           {
             "identifier": "goals_scored",
-            "points": 4,
-            "value": 1,
+            "points": 8,
+            "value": 2,
+            "points_modification": 0
+          },
+          {
+            "identifier": "bonus",
+            "points": 3,
+            "value": 3,
             "points_modification": 0
           }
         ]
@@ -46,29 +52,23 @@
     ]
   },
   "vice": {
-    "id": 366,
-    "name": "Wirtz",
+    "id": 40,
+    "name": "Rogers",
     "position": 6,
     "multiplier": 1,
     "captain": false,
     "vice": true,
-    "raw_points": 3,
-    "counted_points": 3,
+    "raw_points": 2,
+    "counted_points": 2,
     "minutes": 90,
     "explain": [
       {
-        "fixture": 148,
+        "fixture": 155,
         "stats": [
           {
             "identifier": "minutes",
             "points": 2,
             "value": 90,
-            "points_modification": 0
-          },
-          {
-            "identifier": "clean_sheets",
-            "points": 1,
-            "value": 1,
             "points_modification": 0
           }
         ]
@@ -83,17 +83,35 @@
       "multiplier": 1,
       "captain": false,
       "vice": false,
-      "raw_points": 2,
-      "counted_points": 2,
+      "raw_points": 8,
+      "counted_points": 8,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 142,
+          "fixture": 154,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
               "value": 90,
+              "points_modification": 0
+            },
+            {
+              "identifier": "clean_sheets",
+              "points": 4,
+              "value": 1,
+              "points_modification": 0
+            },
+            {
+              "identifier": "saves",
+              "points": 1,
+              "value": 4,
+              "points_modification": 0
+            },
+            {
+              "identifier": "bonus",
+              "points": 1,
+              "value": 1,
               "points_modification": 0
             }
           ]
@@ -107,17 +125,35 @@
       "multiplier": 1,
       "captain": false,
       "vice": false,
-      "raw_points": 2,
-      "counted_points": 2,
-      "minutes": 90,
+      "raw_points": 14,
+      "counted_points": 14,
+      "minutes": 86,
       "explain": [
         {
-          "fixture": 142,
+          "fixture": 154,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
-              "value": 90,
+              "value": 86,
+              "points_modification": 0
+            },
+            {
+              "identifier": "assists",
+              "points": 6,
+              "value": 2,
+              "points_modification": 0
+            },
+            {
+              "identifier": "clean_sheets",
+              "points": 4,
+              "value": 1,
+              "points_modification": 0
+            },
+            {
+              "identifier": "bonus",
+              "points": 2,
+              "value": 2,
               "points_modification": 0
             }
           ]
@@ -131,12 +167,36 @@
       "multiplier": 1,
       "captain": false,
       "vice": false,
-      "raw_points": 3,
-      "counted_points": 3,
+      "raw_points": 2,
+      "counted_points": 2,
+      "minutes": 81,
+      "explain": [
+        {
+          "fixture": 156,
+          "stats": [
+            {
+              "identifier": "minutes",
+              "points": 2,
+              "value": 81,
+              "points_modification": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "position": 4,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "raw_points": 6,
+      "counted_points": 6,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 145,
+          "fixture": 156,
           "stats": [
             {
               "identifier": "minutes",
@@ -145,44 +205,8 @@
               "points_modification": 0
             },
             {
-              "identifier": "goals_conceded",
-              "points": -1,
-              "value": 2,
-              "points_modification": 0
-            },
-            {
-              "identifier": "defensive_contribution",
-              "points": 2,
-              "value": 18,
-              "points_modification": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "name": "Calafiori",
-      "position": 4,
-      "multiplier": 1,
-      "captain": false,
-      "vice": false,
-      "raw_points": 5,
-      "counted_points": 5,
-      "minutes": 70,
-      "explain": [
-        {
-          "fixture": 141,
-          "stats": [
-            {
-              "identifier": "minutes",
-              "points": 2,
-              "value": 70,
-              "points_modification": 0
-            },
-            {
-              "identifier": "assists",
-              "points": 3,
+              "identifier": "clean_sheets",
+              "points": 4,
               "value": 1,
               "points_modification": 0
             }
@@ -197,12 +221,12 @@
       "multiplier": 1,
       "captain": false,
       "vice": false,
-      "raw_points": 10,
-      "counted_points": 10,
+      "raw_points": 8,
+      "counted_points": 8,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 142,
+          "fixture": 154,
           "stats": [
             {
               "identifier": "minutes",
@@ -217,36 +241,6 @@
               "points_modification": 0
             },
             {
-              "identifier": "bonus",
-              "points": 3,
-              "value": 3,
-              "points_modification": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "position": 6,
-      "multiplier": 1,
-      "captain": false,
-      "vice": true,
-      "raw_points": 3,
-      "counted_points": 3,
-      "minutes": 90,
-      "explain": [
-        {
-          "fixture": 148,
-          "stats": [
-            {
-              "identifier": "minutes",
-              "points": 2,
-              "value": 90,
-              "points_modification": 0
-            },
-            {
               "identifier": "clean_sheets",
               "points": 1,
               "value": 1,
@@ -257,23 +251,59 @@
       ]
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
-      "position": 7,
+      "id": 40,
+      "name": "Rogers",
+      "position": 6,
       "multiplier": 1,
       "captain": false,
-      "vice": false,
+      "vice": true,
       "raw_points": 2,
       "counted_points": 2,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 150,
+          "fixture": 155,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
               "value": 90,
+              "points_modification": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "position": 7,
+      "multiplier": 1,
+      "captain": false,
+      "vice": false,
+      "raw_points": 6,
+      "counted_points": 6,
+      "minutes": 90,
+      "explain": [
+        {
+          "fixture": 157,
+          "stats": [
+            {
+              "identifier": "minutes",
+              "points": 2,
+              "value": 90,
+              "points_modification": 0
+            },
+            {
+              "identifier": "assists",
+              "points": 3,
+              "value": 1,
+              "points_modification": 0
+            },
+            {
+              "identifier": "bonus",
+              "points": 1,
+              "value": 1,
               "points_modification": 0
             }
           ]
@@ -287,17 +317,23 @@
       "multiplier": 1,
       "captain": false,
       "vice": false,
-      "raw_points": 2,
-      "counted_points": 2,
-      "minutes": 71,
+      "raw_points": 3,
+      "counted_points": 3,
+      "minutes": 80,
       "explain": [
         {
-          "fixture": 141,
+          "fixture": 152,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
-              "value": 71,
+              "value": 80,
+              "points_modification": 0
+            },
+            {
+              "identifier": "clean_sheets",
+              "points": 1,
+              "value": 1,
               "points_modification": 0
             }
           ]
@@ -305,41 +341,29 @@
       ]
     },
     {
-      "id": 166,
-      "name": "N.Jackson",
+      "id": 106,
+      "name": "Thiago",
       "position": 9,
       "multiplier": 1,
       "captain": false,
       "vice": false,
-      "raw_points": 20,
-      "counted_points": 20,
-      "minutes": 90,
+      "raw_points": 5,
+      "counted_points": 5,
+      "minutes": 80,
       "explain": [
         {
-          "fixture": 143,
+          "fixture": 153,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
-              "value": 90,
-              "points_modification": 0
-            },
-            {
-              "identifier": "goals_scored",
-              "points": 12,
-              "value": 3,
+              "value": 80,
               "points_modification": 0
             },
             {
               "identifier": "assists",
               "points": 3,
               "value": 1,
-              "points_modification": 0
-            },
-            {
-              "identifier": "bonus",
-              "points": 3,
-              "value": 3,
               "points_modification": 0
             }
           ]
@@ -355,15 +379,15 @@
       "vice": false,
       "raw_points": 2,
       "counted_points": 2,
-      "minutes": 71,
+      "minutes": 64,
       "explain": [
         {
-          "fixture": 141,
+          "fixture": 152,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
-              "value": 71,
+              "value": 64,
               "points_modification": 0
             }
           ]
@@ -377,12 +401,12 @@
       "multiplier": 2,
       "captain": true,
       "vice": false,
-      "raw_points": 6,
-      "counted_points": 12,
+      "raw_points": 13,
+      "counted_points": 26,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 149,
+          "fixture": 158,
           "stats": [
             {
               "identifier": "minutes",
@@ -392,8 +416,14 @@
             },
             {
               "identifier": "goals_scored",
-              "points": 4,
-              "value": 1,
+              "points": 8,
+              "value": 2,
+              "points_modification": 0
+            },
+            {
+              "identifier": "bonus",
+              "points": 3,
+              "value": 3,
               "points_modification": 0
             }
           ]
@@ -412,7 +442,7 @@
       "minutes": 0,
       "explain": [
         {
-          "fixture": 141,
+          "fixture": 152,
           "stats": [
             {
               "identifier": "minutes",
@@ -425,35 +455,47 @@
       ]
     },
     {
-      "id": 427,
-      "name": "Mbeumo",
+      "id": 8,
+      "name": "Calafiori",
       "position": 13,
       "multiplier": 0,
       "captain": false,
       "vice": false,
-      "raw_points": 6,
+      "raw_points": 0,
+      "counted_points": 0,
+      "minutes": 0,
+      "explain": [
+        {
+          "fixture": 151,
+          "stats": [
+            {
+              "identifier": "minutes",
+              "points": 0,
+              "value": 0,
+              "points_modification": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": 14,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "raw_points": 2,
       "counted_points": 0,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 144,
+          "fixture": 159,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
               "value": 90,
-              "points_modification": 0
-            },
-            {
-              "identifier": "goals_scored",
-              "points": 5,
-              "value": 1,
-              "points_modification": 0
-            },
-            {
-              "identifier": "yellow_cards",
-              "points": -1,
-              "value": 1,
               "points_modification": 0
             }
           ]
@@ -463,52 +505,16 @@
     {
       "id": 586,
       "name": "Mendy",
-      "position": 14,
-      "multiplier": 0,
-      "captain": false,
-      "vice": false,
-      "raw_points": 8,
-      "counted_points": 0,
-      "minutes": 90,
-      "explain": [
-        {
-          "fixture": 146,
-          "stats": [
-            {
-              "identifier": "minutes",
-              "points": 2,
-              "value": 90,
-              "points_modification": 0
-            },
-            {
-              "identifier": "clean_sheets",
-              "points": 4,
-              "value": 1,
-              "points_modification": 0
-            },
-            {
-              "identifier": "defensive_contribution",
-              "points": 2,
-              "value": 18,
-              "points_modification": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
       "position": 15,
       "multiplier": 0,
       "captain": false,
       "vice": false,
-      "raw_points": 8,
+      "raw_points": 3,
       "counted_points": 0,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 148,
+          "fixture": 158,
           "stats": [
             {
               "identifier": "minutes",
@@ -517,15 +523,15 @@
               "points_modification": 0
             },
             {
-              "identifier": "clean_sheets",
-              "points": 4,
-              "value": 1,
+              "identifier": "goals_conceded",
+              "points": -1,
+              "value": 2,
               "points_modification": 0
             },
             {
               "identifier": "defensive_contribution",
               "points": 2,
-              "value": 11,
+              "value": 10,
               "points_modification": 0
             }
           ]
@@ -546,7 +552,7 @@
       "minutes": 0,
       "explain": [
         {
-          "fixture": 141,
+          "fixture": 152,
           "stats": [
             {
               "identifier": "minutes",
@@ -559,35 +565,47 @@
       ]
     },
     {
-      "id": 427,
-      "name": "Mbeumo",
+      "id": 8,
+      "name": "Calafiori",
       "position": 13,
       "multiplier": 0,
       "captain": false,
       "vice": false,
-      "raw_points": 6,
+      "raw_points": 0,
+      "counted_points": 0,
+      "minutes": 0,
+      "explain": [
+        {
+          "fixture": 151,
+          "stats": [
+            {
+              "identifier": "minutes",
+              "points": 0,
+              "value": 0,
+              "points_modification": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "position": 14,
+      "multiplier": 0,
+      "captain": false,
+      "vice": false,
+      "raw_points": 2,
       "counted_points": 0,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 144,
+          "fixture": 159,
           "stats": [
             {
               "identifier": "minutes",
               "points": 2,
               "value": 90,
-              "points_modification": 0
-            },
-            {
-              "identifier": "goals_scored",
-              "points": 5,
-              "value": 1,
-              "points_modification": 0
-            },
-            {
-              "identifier": "yellow_cards",
-              "points": -1,
-              "value": 1,
               "points_modification": 0
             }
           ]
@@ -597,52 +615,16 @@
     {
       "id": 586,
       "name": "Mendy",
-      "position": 14,
-      "multiplier": 0,
-      "captain": false,
-      "vice": false,
-      "raw_points": 8,
-      "counted_points": 0,
-      "minutes": 90,
-      "explain": [
-        {
-          "fixture": 146,
-          "stats": [
-            {
-              "identifier": "minutes",
-              "points": 2,
-              "value": 90,
-              "points_modification": 0
-            },
-            {
-              "identifier": "clean_sheets",
-              "points": 4,
-              "value": 1,
-              "points_modification": 0
-            },
-            {
-              "identifier": "defensive_contribution",
-              "points": 2,
-              "value": 18,
-              "points_modification": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 334,
-      "name": "Muharemović",
       "position": 15,
       "multiplier": 0,
       "captain": false,
       "vice": false,
-      "raw_points": 8,
+      "raw_points": 3,
       "counted_points": 0,
       "minutes": 90,
       "explain": [
         {
-          "fixture": 148,
+          "fixture": 158,
           "stats": [
             {
               "identifier": "minutes",
@@ -651,15 +633,15 @@
               "points_modification": 0
             },
             {
-              "identifier": "clean_sheets",
-              "points": 4,
-              "value": 1,
+              "identifier": "goals_conceded",
+              "points": -1,
+              "value": 2,
               "points_modification": 0
             },
             {
               "identifier": "defensive_contribution",
               "points": 2,
-              "value": 11,
+              "value": 10,
               "points_modification": 0
             }
           ]
@@ -667,64 +649,79 @@
       ]
     }
   ],
-  "counted_points_from_picks": 63,
+  "counted_points_from_picks": 82,
   "official_points_reconciliation": {
-    "official": 63,
-    "picks_counted": 63,
+    "official": 82,
+    "picks_counted": 82,
     "difference": 0,
     "note": "Difference may reflect event chips, substitutions, deductions, or scoring nuances; do not assume direct equivalence."
   },
-  "transfers": [],
+  "transfers": [
+    {
+      "time": "2026-12-12T19:15:50.382520Z",
+      "in_id": 40,
+      "out_id": 427,
+      "in": "Rogers",
+      "out": "Mbeumo"
+    },
+    {
+      "time": "2026-12-12T18:49:57.154802Z",
+      "in_id": 106,
+      "out_id": 166,
+      "in": "Thiago",
+      "out": "N.Jackson"
+    }
+  ],
   "captain_alternatives": [
     {
-      "name": "N.Jackson",
-      "raw_points": 20,
-      "realized_extra_if_captained": 14
-    },
-    {
-      "name": "Groß",
-      "raw_points": 10,
-      "realized_extra_if_captained": 4
-    },
-    {
-      "name": "Calafiori",
-      "raw_points": 5,
-      "realized_extra_if_captained": -1
-    },
-    {
-      "name": "Affengruber",
-      "raw_points": 3,
-      "realized_extra_if_captained": -3
-    },
-    {
-      "name": "Wirtz",
-      "raw_points": 3,
-      "realized_extra_if_captained": -3
+      "name": "De Cuyper",
+      "raw_points": 14,
+      "realized_extra_if_captained": 1
     },
     {
       "name": "Verbruggen",
-      "raw_points": 2,
-      "realized_extra_if_captained": -4
+      "raw_points": 8,
+      "realized_extra_if_captained": -5
     },
     {
-      "name": "De Cuyper",
-      "raw_points": 2,
-      "realized_extra_if_captained": -4
+      "name": "Groß",
+      "raw_points": 8,
+      "realized_extra_if_captained": -5
     },
     {
-      "name": "Gibbs-White",
-      "raw_points": 2,
-      "realized_extra_if_captained": -4
+      "name": "Muharemović",
+      "raw_points": 6,
+      "realized_extra_if_captained": -7
+    },
+    {
+      "name": "Wirtz",
+      "raw_points": 6,
+      "realized_extra_if_captained": -7
+    },
+    {
+      "name": "Thiago",
+      "raw_points": 5,
+      "realized_extra_if_captained": -8
     },
     {
       "name": "Tavernier",
+      "raw_points": 3,
+      "realized_extra_if_captained": -10
+    },
+    {
+      "name": "Affengruber",
       "raw_points": 2,
-      "realized_extra_if_captained": -4
+      "realized_extra_if_captained": -11
+    },
+    {
+      "name": "Rogers",
+      "raw_points": 2,
+      "realized_extra_if_captained": -11
     },
     {
       "name": "Evanilson",
       "raw_points": 2,
-      "realized_extra_if_captained": -4
+      "realized_extra_if_captained": -11
     }
   ],
   "caveat": "Hindsight captain comparison is descriptive, not evidence of a superior pre-deadline prediction."

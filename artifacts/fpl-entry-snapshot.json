@@ -13,19 +13,19 @@
     "overall_points": 960,
     "overall_rank": 1491705,
     "last_gw_points": 82,
-    "last_gw_rank": 2883885
+    "last_gw_rank": 2883880
   },
   "gameweek": {
     "id": 16,
     "name": "Gameweek 16",
     "deadline": "2026-12-19T11:00:00Z",
-    "finished": false,
+    "finished": true,
     "current_official_event": 16
   },
   "gw_stats": {
     "points": 82,
     "total_points": 960,
-    "overall_rank": 1445114,
+    "overall_rank": 1491705,
     "rank": 2883885,
     "rank_sort": 2889343,
     "event_transfers": 2,
@@ -58,11 +58,11 @@
       "news": "",
       "minutes": 1440,
       "total_points": 90,
-      "form": "5.5",
+      "form": "6.2",
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "28.5"
+      "selected_by_percent": "28.6"
     },
     {
       "id": 115,
@@ -78,11 +78,11 @@
       "news": "",
       "minutes": 1314,
       "total_points": 105,
-      "form": "5.0",
+      "form": "5.8",
       "xg": "4.04",
       "xa": "3.15",
       "xgi": "7.19",
-      "selected_by_percent": "54.8"
+      "selected_by_percent": "54.9"
     },
     {
       "id": 650,
@@ -122,7 +122,7 @@
       "xg": "1.18",
       "xa": "0.41",
       "xgi": "1.59",
-      "selected_by_percent": "15.2"
+      "selected_by_percent": "15.3"
     },
     {
       "id": 124,
@@ -138,7 +138,7 @@
       "news": "",
       "minutes": 1420,
       "total_points": 100,
-      "form": "5.0",
+      "form": "5.2",
       "xg": "4.57",
       "xa": "4.29",
       "xgi": "8.86",
@@ -178,11 +178,11 @@
       "news": "",
       "minutes": 1321,
       "total_points": 88,
-      "form": "7.0",
+      "form": "5.6",
       "xg": "3.52",
       "xa": "3.87",
       "xgi": "7.39",
-      "selected_by_percent": "37.2"
+      "selected_by_percent": "37.3"
     },
     {
       "id": 68,
@@ -202,7 +202,7 @@
       "xg": "4.93",
       "xa": "2.99",
       "xgi": "7.92",
-      "selected_by_percent": "35.6"
+      "selected_by_percent": "35.2"
     },
     {
       "id": 106,
@@ -222,7 +222,7 @@
       "xg": "6.27",
       "xa": "1.52",
       "xgi": "7.79",
-      "selected_by_percent": "8.9"
+      "selected_by_percent": "9.2"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "6.11",
       "xa": "1.42",
       "xgi": "7.53",
-      "selected_by_percent": "30.8"
+      "selected_by_percent": "30.3"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "1.26",
       "xa": "1.12",
       "xgi": "2.38",
-      "selected_by_percent": "38.9"
+      "selected_by_percent": "38.6"
     },
     {
       "id": 480,
@@ -322,7 +322,7 @@
       "xg": "5.12",
       "xa": "3.67",
       "xgi": "8.79",
-      "selected_by_percent": "15.2"
+      "selected_by_percent": "15.1"
     },
     {
       "id": 586,
@@ -592,7 +592,7 @@
       "total_points": 960,
       "rank": 2883885,
       "rank_sort": 2889343,
-      "overall_rank": 1445114,
+      "overall_rank": 1491705,
       "percentile_rank": 30,
       "overall_rank_percentage": "13",
       "bank": 12,
@@ -1926,7 +1926,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-22T10:23:21.397Z",
+  "generated_at": "2026-12-22T19:24:20.925Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
