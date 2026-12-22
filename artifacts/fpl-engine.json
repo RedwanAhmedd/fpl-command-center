@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:07:38.829Z",
+  "generated_at": "2026-12-22T02:42:34.143Z",
   "captaincy": [
     {
       "id": 411,
@@ -267,6 +267,21 @@
       {
         "transfers": 1,
         "out": [
+          "Calafiori"
+        ],
+        "in": [
+          "Manzambi"
+        ],
+        "projected_edge": 2.29,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
           "Affengruber"
         ],
         "in": [
@@ -300,24 +315,9 @@
           "Calafiori"
         ],
         "in": [
-          "Manzambi"
+          "Neto"
         ],
-        "projected_edge": 2.06,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Rogers"
-        ],
-        "in": [
-          "Barnes"
-        ],
-        "projected_edge": 2.03,
+        "projected_edge": 2.16,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -330,9 +330,9 @@
           "Calafiori"
         ],
         "in": [
-          "Neto"
+          "Alysson"
         ],
-        "projected_edge": 2,
+        "projected_edge": 1.92,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -357,12 +357,12 @@
       {
         "transfers": 1,
         "out": [
-          "Calafiori"
+          "Rogers"
         ],
         "in": [
-          "Alysson"
+          "Barnes"
         ],
-        "projected_edge": 1.79,
+        "projected_edge": 1.88,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
