@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 960,
-    "overall_rank": 1491705,
+    "overall_rank": 1491704,
     "last_gw_points": 82,
-    "last_gw_rank": 2883880
+    "last_gw_rank": 2883877
   },
   "gameweek": {
     "id": 16,
@@ -82,7 +82,7 @@
       "xg": "4.04",
       "xa": "3.15",
       "xgi": "7.19",
-      "selected_by_percent": "54.9"
+      "selected_by_percent": "55.0"
     },
     {
       "id": 650,
@@ -113,7 +113,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 5.4,
+      "price": 5.5,
       "status": "a",
       "news": "",
       "minutes": 1440,
@@ -142,7 +142,7 @@
       "xg": "4.57",
       "xa": "4.29",
       "xgi": "8.86",
-      "selected_by_percent": "49.8"
+      "selected_by_percent": "49.9"
     },
     {
       "id": 40,
@@ -202,7 +202,7 @@
       "xg": "4.93",
       "xa": "2.99",
       "xgi": "7.92",
-      "selected_by_percent": "35.2"
+      "selected_by_percent": "35.0"
     },
     {
       "id": 106,
@@ -213,7 +213,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 7.8,
+      "price": 7.9,
       "status": "a",
       "news": "",
       "minutes": 1084,
@@ -222,7 +222,7 @@
       "xg": "6.27",
       "xa": "1.52",
       "xgi": "7.79",
-      "selected_by_percent": "9.2"
+      "selected_by_percent": "9.4"
     },
     {
       "id": 79,
@@ -233,7 +233,7 @@
       "multiplier": 1,
       "captain": false,
       "vice_captain": false,
-      "price": 6.8,
+      "price": 6.7,
       "status": "a",
       "news": "",
       "minutes": 1314,
@@ -242,7 +242,7 @@
       "xg": "6.11",
       "xa": "1.42",
       "xgi": "7.53",
-      "selected_by_percent": "30.3"
+      "selected_by_percent": "30.0"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "1.26",
       "xa": "1.12",
       "xgi": "2.38",
-      "selected_by_percent": "38.6"
+      "selected_by_percent": "38.5"
     },
     {
       "id": 480,
@@ -1926,7 +1926,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-22T19:24:20.925Z",
+  "generated_at": "2026-12-23T01:27:19.909Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
