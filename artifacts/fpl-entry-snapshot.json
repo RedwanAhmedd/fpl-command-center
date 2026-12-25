@@ -13,7 +13,7 @@
     "overall_points": 960,
     "overall_rank": 1491706,
     "last_gw_points": 82,
-    "last_gw_rank": 2883865
+    "last_gw_rank": 2883861
   },
   "gameweek": {
     "id": 16,
@@ -202,7 +202,7 @@
       "xg": "4.93",
       "xa": "2.99",
       "xgi": "7.92",
-      "selected_by_percent": "33.9"
+      "selected_by_percent": "33.7"
     },
     {
       "id": 106,
@@ -222,7 +222,7 @@
       "xg": "6.27",
       "xa": "1.52",
       "xgi": "7.79",
-      "selected_by_percent": "10.2"
+      "selected_by_percent": "10.4"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "6.11",
       "xa": "1.42",
       "xgi": "7.53",
-      "selected_by_percent": "28.8"
+      "selected_by_percent": "28.6"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "1.26",
       "xa": "1.12",
       "xgi": "2.38",
-      "selected_by_percent": "38.0"
+      "selected_by_percent": "37.9"
     },
     {
       "id": 480,
@@ -1926,7 +1926,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-24T18:50:54.097Z",
+  "generated_at": "2026-12-25T01:24:11.497Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
