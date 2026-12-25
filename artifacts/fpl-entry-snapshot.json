@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 960,
-    "overall_rank": 1491706,
+    "overall_rank": 1491707,
     "last_gw_points": 82,
-    "last_gw_rank": 2883861
+    "last_gw_rank": 2883860
   },
   "gameweek": {
     "id": 16,
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "28.7"
+      "selected_by_percent": "28.8"
     },
     {
       "id": 115,
@@ -82,7 +82,7 @@
       "xg": "4.04",
       "xa": "3.15",
       "xgi": "7.19",
-      "selected_by_percent": "55.3"
+      "selected_by_percent": "55.4"
     },
     {
       "id": 650,
@@ -162,7 +162,7 @@
       "xg": "4.02",
       "xa": "2.23",
       "xgi": "6.25",
-      "selected_by_percent": "42.3"
+      "selected_by_percent": "42.4"
     },
     {
       "id": 366,
@@ -202,7 +202,7 @@
       "xg": "4.93",
       "xa": "2.99",
       "xgi": "7.92",
-      "selected_by_percent": "33.7"
+      "selected_by_percent": "33.5"
     },
     {
       "id": 106,
@@ -222,7 +222,7 @@
       "xg": "6.27",
       "xa": "1.52",
       "xgi": "7.79",
-      "selected_by_percent": "10.4"
+      "selected_by_percent": "10.5"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "6.11",
       "xa": "1.42",
       "xgi": "7.53",
-      "selected_by_percent": "28.6"
+      "selected_by_percent": "28.3"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "1.26",
       "xa": "1.12",
       "xgi": "2.38",
-      "selected_by_percent": "37.9"
+      "selected_by_percent": "37.8"
     },
     {
       "id": 480,
@@ -322,7 +322,7 @@
       "xg": "5.12",
       "xa": "3.67",
       "xgi": "8.79",
-      "selected_by_percent": "14.8"
+      "selected_by_percent": "14.7"
     },
     {
       "id": 586,
@@ -1926,7 +1926,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-25T01:24:11.497Z",
+  "generated_at": "2026-12-25T10:42:36.136Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
