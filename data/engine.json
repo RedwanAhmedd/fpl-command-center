@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T08:45:34.818Z",
+  "generated_at": "2026-12-27T16:06:21.157Z",
   "captaincy": [
     {
       "id": 411,
@@ -47,6 +47,21 @@
       "rank": 3
     },
     {
+      "id": 40,
+      "name": "Rogers",
+      "status": "a",
+      "next_fixture": {
+        "gw": 17,
+        "opponent": "COV",
+        "venue": "A",
+        "difficulty": 2,
+        "kickoff": "2026-12-27T14:00:00Z"
+      },
+      "score": 5.64,
+      "risk": "LOW",
+      "rank": 4
+    },
+    {
       "id": 366,
       "name": "Wirtz",
       "status": "a",
@@ -58,21 +73,6 @@
         "kickoff": "2026-12-26T17:30:00Z"
       },
       "score": 5.55,
-      "risk": "LOW",
-      "rank": 4
-    },
-    {
-      "id": 109,
-      "name": "Verbruggen",
-      "status": "a",
-      "next_fixture": {
-        "gw": 17,
-        "opponent": "FUL",
-        "venue": "A",
-        "difficulty": 2,
-        "kickoff": "2026-12-26T15:00:00Z"
-      },
-      "score": 5.5,
       "risk": "LOW",
       "rank": 5
     }
@@ -267,21 +267,6 @@
       {
         "transfers": 1,
         "out": [
-          "Rogers"
-        ],
-        "in": [
-          "B.Fernandes"
-        ],
-        "projected_edge": 2,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
           "Mendy"
         ],
         "in": [
@@ -378,6 +363,21 @@
           "Mukiele"
         ],
         "projected_edge": 1.79,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Calafiori"
+        ],
+        "in": [
+          "Vuskovic"
+        ],
+        "projected_edge": 1.78,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
