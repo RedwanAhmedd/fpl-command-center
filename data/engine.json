@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:44:48.038Z",
+  "generated_at": "2026-12-27T01:28:20.030Z",
   "captaincy": [
     {
       "id": 411,
@@ -12,7 +12,7 @@
         "difficulty": 3,
         "kickoff": "2026-12-26T20:00:00Z"
       },
-      "score": 9.3,
+      "score": 9.35,
       "risk": "LOW",
       "rank": 1
     },
@@ -152,7 +152,7 @@
         "in": [
           "N.Jackson"
         ],
-        "projected_edge": 2.34,
+        "projected_edge": 2.35,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -212,7 +212,7 @@
         "in": [
           "Calvert-Lewin"
         ],
-        "projected_edge": 2.14,
+        "projected_edge": 2.15,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -297,21 +297,6 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
-        ],
-        "in": [
-          "Hall"
-        ],
-        "projected_edge": 1.94,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
           "Mendy"
         ],
         "in": [
@@ -322,6 +307,21 @@
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
         "confidence": "MEDIUM",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Hall"
+        ],
+        "projected_edge": 1.91,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
         "failure_mode": "projection/role regression"
       },
       {
@@ -345,9 +345,9 @@
           "Affengruber"
         ],
         "in": [
-          "F.Kadıoğlu"
+          "Ajer"
         ],
-        "projected_edge": 1.8,
+        "projected_edge": 1.86,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -357,12 +357,12 @@
       {
         "transfers": 1,
         "out": [
-          "Calafiori"
+          "Affengruber"
         ],
         "in": [
-          "Vuskovic"
+          "F.Kadıoğlu"
         ],
-        "projected_edge": 1.78,
+        "projected_edge": 1.8,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -377,7 +377,7 @@
         "in": [
           "Mukiele"
         ],
-        "projected_edge": 1.78,
+        "projected_edge": 1.79,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
