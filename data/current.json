@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 1009,
-    "overall_rank": 1576737,
+    "overall_rank": 1576734,
     "last_gw_points": 49,
-    "last_gw_rank": 4313855
+    "last_gw_rank": 4313856
   },
   "gameweek": {
     "id": 17,
@@ -162,7 +162,7 @@
       "xg": "4.02",
       "xa": "2.23",
       "xgi": "6.25",
-      "selected_by_percent": "42.8"
+      "selected_by_percent": "42.9"
     },
     {
       "id": 366,
@@ -182,7 +182,7 @@
       "xg": "3.57",
       "xa": "3.98",
       "xgi": "7.55",
-      "selected_by_percent": "37.3"
+      "selected_by_percent": "37.2"
     },
     {
       "id": 480,
@@ -242,7 +242,7 @@
       "xg": "6.28",
       "xa": "1.44",
       "xgi": "7.72",
-      "selected_by_percent": "25.3"
+      "selected_by_percent": "25.2"
     },
     {
       "id": 411,
@@ -259,9 +259,9 @@
       "minutes": 1519,
       "total_points": 126,
       "form": "9.0",
-      "xg": "13.46",
+      "xg": "13.43",
       "xa": "1.27",
-      "xgi": "14.73",
+      "xgi": "14.70",
       "selected_by_percent": "78.9"
     },
     {
@@ -302,7 +302,7 @@
       "xg": "4.93",
       "xa": "3.39",
       "xgi": "8.32",
-      "selected_by_percent": "31.0"
+      "selected_by_percent": "30.9"
     },
     {
       "id": 650,
@@ -3102,7 +3102,7 @@
               "element": 391
             },
             {
-              "value": 17,
+              "value": 20,
               "element": 481
             },
             {
@@ -3130,15 +3130,15 @@
               "element": 237
             },
             {
-              "value": 9,
-              "element": 390
-            },
-            {
-              "value": 5,
+              "value": 8,
               "element": 397
             },
             {
-              "value": 1,
+              "value": 6,
+              "element": 390
+            },
+            {
+              "value": 4,
               "element": 399
             }
           ],
@@ -3217,7 +3217,7 @@
               "element": 481
             },
             {
-              "value": 10,
+              "value": 9,
               "element": 616
             },
             {
@@ -4337,7 +4337,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-27T01:28:19.834Z",
+  "generated_at": "2026-12-27T08:45:34.531Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
