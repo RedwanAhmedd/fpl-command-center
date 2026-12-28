@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 1016,
-    "overall_rank": 1745086,
+    "overall_rank": 1745085,
     "last_gw_points": 56,
-    "last_gw_rank": 6722832
+    "last_gw_rank": 6722808
   },
   "gameweek": {
     "id": 17,
@@ -102,7 +102,7 @@
       "xg": "1.26",
       "xa": "1.25",
       "xgi": "2.51",
-      "selected_by_percent": "36.3"
+      "selected_by_percent": "36.1"
     },
     {
       "id": 334,
@@ -142,7 +142,7 @@
       "xg": "5.18",
       "xa": "4.38",
       "xgi": "9.56",
-      "selected_by_percent": "49.9"
+      "selected_by_percent": "49.8"
     },
     {
       "id": 40,
@@ -182,7 +182,7 @@
       "xg": "3.57",
       "xa": "3.98",
       "xgi": "7.55",
-      "selected_by_percent": "36.5"
+      "selected_by_percent": "36.4"
     },
     {
       "id": 480,
@@ -242,7 +242,7 @@
       "xg": "6.28",
       "xa": "1.44",
       "xgi": "7.72",
-      "selected_by_percent": "23.4"
+      "selected_by_percent": "23.2"
     },
     {
       "id": 411,
@@ -302,7 +302,7 @@
       "xg": "4.93",
       "xa": "3.39",
       "xgi": "8.32",
-      "selected_by_percent": "30.2"
+      "selected_by_percent": "30.1"
     },
     {
       "id": 650,
@@ -4236,12 +4236,12 @@
               "element": 1
             },
             {
-              "value": 4,
-              "element": 16
+              "value": 3,
+              "element": 14
             },
             {
               "value": 3,
-              "element": 14
+              "element": 16
             },
             {
               "value": 3,
@@ -4262,7 +4262,7 @@
               "element": 214
             },
             {
-              "value": 22,
+              "value": 23,
               "element": 198
             },
             {
@@ -4343,12 +4343,12 @@
               "element": 10
             },
             {
-              "value": 5,
-              "element": 16
+              "value": 4,
+              "element": 15
             },
             {
               "value": 4,
-              "element": 15
+              "element": 16
             },
             {
               "value": 4,
@@ -4386,11 +4386,11 @@
             },
             {
               "value": 11,
-              "element": 214
+              "element": 202
             },
             {
               "value": 10,
-              "element": 202
+              "element": 214
             },
             {
               "value": 8,
@@ -4419,6 +4419,10 @@
             {
               "value": 1,
               "element": 213
+            },
+            {
+              "value": 1,
+              "element": 222
             },
             {
               "value": 1,
@@ -5382,7 +5386,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-28T01:01:13.400Z",
+  "generated_at": "2026-12-28T08:02:34.869Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
