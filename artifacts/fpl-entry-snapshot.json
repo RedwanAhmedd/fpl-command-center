@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 1016,
-    "overall_rank": 1778686,
+    "overall_rank": 1778683,
     "last_gw_points": 56,
-    "last_gw_rank": 7576877
+    "last_gw_rank": 7576828
   },
   "gameweek": {
     "id": 17,
@@ -58,11 +58,11 @@
       "news": "",
       "minutes": 1530,
       "total_points": 97,
-      "form": "6.3",
+      "form": "7.2",
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "29.0"
+      "selected_by_percent": "28.7"
     },
     {
       "id": 115,
@@ -78,11 +78,11 @@
       "news": "",
       "minutes": 1394,
       "total_points": 115,
-      "form": "6.5",
+      "form": "7.4",
       "xg": "4.04",
       "xa": "3.77",
       "xgi": "7.81",
-      "selected_by_percent": "56.3"
+      "selected_by_percent": "56.4"
     },
     {
       "id": 8,
@@ -98,11 +98,11 @@
       "news": "",
       "minutes": 1088,
       "total_points": 65,
-      "form": "1.2",
+      "form": "1.4",
       "xg": "1.26",
       "xa": "1.25",
       "xgi": "2.51",
-      "selected_by_percent": "35.0"
+      "selected_by_percent": "33.5"
     },
     {
       "id": 334,
@@ -122,7 +122,7 @@
       "xg": "1.20",
       "xa": "0.42",
       "xgi": "1.62",
-      "selected_by_percent": "16.2"
+      "selected_by_percent": "16.3"
     },
     {
       "id": 124,
@@ -138,11 +138,11 @@
       "news": "",
       "minutes": 1510,
       "total_points": 103,
-      "form": "4.8",
+      "form": "5.4",
       "xg": "5.18",
       "xa": "4.38",
       "xgi": "9.56",
-      "selected_by_percent": "49.2"
+      "selected_by_percent": "48.3"
     },
     {
       "id": 40,
@@ -162,7 +162,7 @@
       "xg": "4.08",
       "xa": "2.43",
       "xgi": "6.51",
-      "selected_by_percent": "43.6"
+      "selected_by_percent": "44.4"
     },
     {
       "id": 366,
@@ -178,11 +178,11 @@
       "news": "",
       "minutes": 1340,
       "total_points": 89,
-      "form": "4.8",
+      "form": "4.4",
       "xg": "3.57",
       "xa": "3.98",
       "xgi": "7.55",
-      "selected_by_percent": "35.0"
+      "selected_by_percent": "33.1"
     },
     {
       "id": 480,
@@ -202,7 +202,7 @@
       "xg": "5.87",
       "xa": "3.88",
       "xgi": "9.75",
-      "selected_by_percent": "12.8"
+      "selected_by_percent": "11.9"
     },
     {
       "id": 106,
@@ -222,7 +222,7 @@
       "xg": "6.60",
       "xa": "1.55",
       "xgi": "8.15",
-      "selected_by_percent": "12.8"
+      "selected_by_percent": "13.9"
     },
     {
       "id": 79,
@@ -238,11 +238,11 @@
       "news": "",
       "minutes": 1341,
       "total_points": 83,
-      "form": "2.7",
+      "form": "1.8",
       "xg": "6.28",
       "xa": "1.44",
       "xgi": "7.72",
-      "selected_by_percent": "21.8"
+      "selected_by_percent": "20.1"
     },
     {
       "id": 411,
@@ -262,7 +262,7 @@
       "xg": "13.43",
       "xa": "1.27",
       "xgi": "14.70",
-      "selected_by_percent": "79.2"
+      "selected_by_percent": "79.3"
     },
     {
       "id": 572,
@@ -278,11 +278,11 @@
       "news": "",
       "minutes": 1530,
       "total_points": 88,
-      "form": "4.8",
+      "form": "5.6",
       "xg": "0.00",
       "xa": "0.00",
       "xgi": "0.00",
-      "selected_by_percent": "15.4"
+      "selected_by_percent": "15.6"
     },
     {
       "id": 68,
@@ -298,11 +298,11 @@
       "news": "",
       "minutes": 1364,
       "total_points": 86,
-      "form": "3.3",
+      "form": "2.0",
       "xg": "4.93",
       "xa": "3.39",
       "xgi": "8.32",
-      "selected_by_percent": "28.9"
+      "selected_by_percent": "27.3"
     },
     {
       "id": 650,
@@ -318,7 +318,7 @@
       "news": "",
       "minutes": 1251,
       "total_points": 46,
-      "form": "1.7",
+      "form": "1.8",
       "xg": "0.66",
       "xa": "0.40",
       "xgi": "1.06",
@@ -338,11 +338,11 @@
       "news": "Thigh injury - 75% chance of playing",
       "minutes": 1112,
       "total_points": 65,
-      "form": "4.3",
+      "form": "5.2",
       "xg": "0.71",
       "xa": "0.01",
       "xgi": "0.72",
-      "selected_by_percent": "4.3"
+      "selected_by_percent": "4.2"
     }
   ],
   "bank": 0.4,
@@ -1950,7 +1950,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-29T07:17:10.901Z",
+  "generated_at": "2026-12-29T17:20:54.407Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
