@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:51:54.447Z",
+  "generated_at": "2026-12-29T18:47:43.358Z",
   "captaincy": [
     {
       "id": 411,
@@ -27,7 +27,7 @@
         "difficulty": 3,
         "kickoff": "2026-12-29T19:30:00Z"
       },
-      "score": 6.91,
+      "score": 7.18,
       "risk": "LOW",
       "rank": 2
     },
@@ -42,7 +42,7 @@
         "difficulty": 3,
         "kickoff": "2026-12-29T19:30:00Z"
       },
-      "score": 6.4,
+      "score": 6.58,
       "risk": "LOW",
       "rank": 3
     },
@@ -62,17 +62,17 @@
       "rank": 4
     },
     {
-      "id": 366,
-      "name": "Wirtz",
+      "id": 68,
+      "name": "Tavernier",
       "status": "a",
       "next_fixture": {
         "gw": 18,
-        "opponent": "AVL",
+        "opponent": "CRY",
         "venue": "A",
-        "difficulty": 3,
-        "kickoff": "2026-12-30T20:15:00Z"
+        "difficulty": 2,
+        "kickoff": "2026-12-30T19:30:00Z"
       },
-      "score": 5.55,
+      "score": 5.54,
       "risk": "LOW",
       "rank": 5
     }
@@ -87,12 +87,42 @@
       {
         "transfers": 1,
         "out": [
+          "Elvedi"
+        ],
+        "in": [
+          "B.Fernandes"
+        ],
+        "projected_edge": 3.46,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
           "Affengruber"
         ],
         "in": [
           "Vuskovic"
         ],
-        "projected_edge": 2.7,
+        "projected_edge": 2.93,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Elvedi"
+        ],
+        "in": [
+          "Barnes"
+        ],
+        "projected_edge": 2.84,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -117,12 +147,12 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Elvedi"
         ],
         "in": [
-          "Hill"
+          "Manzambi"
         ],
-        "projected_edge": 2.43,
+        "projected_edge": 2.55,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -132,16 +162,31 @@
       {
         "transfers": 1,
         "out": [
-          "Mendy"
+          "Affengruber"
         ],
         "in": [
-          "Vuskovic"
+          "Hume"
         ],
-        "projected_edge": 2.34,
+        "projected_edge": 2.48,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
-        "confidence": "MEDIUM",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Affengruber"
+        ],
+        "in": [
+          "Hill"
+        ],
+        "projected_edge": 2.47,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
         "failure_mode": "projection/role regression"
       },
       {
@@ -162,12 +207,27 @@
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Evanilson"
         ],
         "in": [
-          "Silva"
+          "N.Jackson"
         ],
-        "projected_edge": 2.28,
+        "projected_edge": 2.24,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Tavernier"
+        ],
+        "in": [
+          "B.Fernandes"
+        ],
+        "projected_edge": 2.18,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -180,9 +240,24 @@
           "Affengruber"
         ],
         "in": [
-          "Hume"
+          "O'Nien"
         ],
-        "projected_edge": 2.15,
+        "projected_edge": 2.14,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Elvedi"
+        ],
+        "in": [
+          "Gomez"
+        ],
+        "projected_edge": 2.09,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -207,16 +282,16 @@
       {
         "transfers": 1,
         "out": [
-          "Mendy"
+          "Affengruber"
         ],
         "in": [
-          "Hill"
+          "Mukiele"
         ],
-        "projected_edge": 2.07,
+        "projected_edge": 1.94,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
-        "confidence": "MEDIUM",
+        "confidence": "LOW",
         "failure_mode": "projection/role regression"
       },
       {
@@ -225,69 +300,24 @@
           "Affengruber"
         ],
         "in": [
-          "O'Nien"
-        ],
-        "projected_edge": 2.02,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Calafiori"
-        ],
-        "in": [
-          "Vuskovic"
-        ],
-        "projected_edge": 2,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Evanilson"
-        ],
-        "in": [
-          "N.Jackson"
-        ],
-        "projected_edge": 1.96,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Mendy"
-        ],
-        "in": [
-          "Silva"
+          "White"
         ],
         "projected_edge": 1.92,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
-        "confidence": "MEDIUM",
+        "confidence": "LOW",
         "failure_mode": "projection/role regression"
       },
       {
         "transfers": 1,
         "out": [
-          "Affengruber"
+          "Elvedi"
         ],
         "in": [
-          "Hall"
+          "Ødegaard"
         ],
-        "projected_edge": 1.85,
+        "projected_edge": 1.88,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -312,57 +342,12 @@
       {
         "transfers": 1,
         "out": [
-          "Mendy"
+          "Affengruber"
         ],
         "in": [
-          "Hume"
+          "F.Kadıoğlu"
         ],
-        "projected_edge": 1.79,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "MEDIUM",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Tavernier"
-        ],
-        "in": [
-          "B.Fernandes"
-        ],
-        "projected_edge": 1.77,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Gibbs-White"
-        ],
-        "in": [
-          "Barnes"
-        ],
-        "projected_edge": 1.74,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Calafiori"
-        ],
-        "in": [
-          "Hill"
-        ],
-        "projected_edge": 1.73,
+        "projected_edge": 1.81,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -375,7 +360,22 @@
           "Affengruber"
         ],
         "in": [
-          "Mukiele"
+          "Ajayi"
+        ],
+        "projected_edge": 1.81,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Evanilson"
+        ],
+        "in": [
+          "Calvert-Lewin"
         ],
         "projected_edge": 1.73,
         "affordable": "UNKNOWN",
@@ -389,7 +389,7 @@
       "status": "DEFERRED_UNTIL_SELLING_PRICES_AND_FT_VERIFIED"
     },
     "private_state": {
-      "bank": 0.4,
+      "bank": 0.2,
       "free_transfers": "UNKNOWN_PUBLIC_API"
     },
     "rule": "No route is ACT NOW unless legality, actual selling prices, and private state are verified. Positional compatibility is mandatory."
