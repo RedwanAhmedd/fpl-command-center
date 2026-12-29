@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 1016,
-    "overall_rank": 1778688,
+    "overall_rank": 1778686,
     "last_gw_points": 56,
-    "last_gw_rank": 7576898
+    "last_gw_rank": 7576877
   },
   "gameweek": {
     "id": 17,
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "29.1"
+      "selected_by_percent": "29.0"
     },
     {
       "id": 115,
@@ -102,7 +102,7 @@
       "xg": "1.26",
       "xa": "1.25",
       "xgi": "2.51",
-      "selected_by_percent": "35.3"
+      "selected_by_percent": "35.0"
     },
     {
       "id": 334,
@@ -142,7 +142,7 @@
       "xg": "5.18",
       "xa": "4.38",
       "xgi": "9.56",
-      "selected_by_percent": "49.4"
+      "selected_by_percent": "49.2"
     },
     {
       "id": 40,
@@ -162,7 +162,7 @@
       "xg": "4.08",
       "xa": "2.43",
       "xgi": "6.51",
-      "selected_by_percent": "43.4"
+      "selected_by_percent": "43.6"
     },
     {
       "id": 366,
@@ -182,7 +182,7 @@
       "xg": "3.57",
       "xa": "3.98",
       "xgi": "7.55",
-      "selected_by_percent": "35.4"
+      "selected_by_percent": "35.0"
     },
     {
       "id": 480,
@@ -202,7 +202,7 @@
       "xg": "5.87",
       "xa": "3.88",
       "xgi": "9.75",
-      "selected_by_percent": "13.0"
+      "selected_by_percent": "12.8"
     },
     {
       "id": 106,
@@ -222,7 +222,7 @@
       "xg": "6.60",
       "xa": "1.55",
       "xgi": "8.15",
-      "selected_by_percent": "12.6"
+      "selected_by_percent": "12.8"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "6.28",
       "xa": "1.44",
       "xgi": "7.72",
-      "selected_by_percent": "22.1"
+      "selected_by_percent": "21.8"
     },
     {
       "id": 411,
@@ -282,7 +282,7 @@
       "xg": "0.00",
       "xa": "0.00",
       "xgi": "0.00",
-      "selected_by_percent": "15.3"
+      "selected_by_percent": "15.4"
     },
     {
       "id": 68,
@@ -302,7 +302,7 @@
       "xg": "4.93",
       "xa": "3.39",
       "xgi": "8.32",
-      "selected_by_percent": "29.2"
+      "selected_by_percent": "28.9"
     },
     {
       "id": 650,
@@ -1950,7 +1950,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-28T22:35:22.383Z",
+  "generated_at": "2026-12-29T07:17:10.901Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
