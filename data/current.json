@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 1049,
-    "overall_rank": 1342563,
+    "overall_rank": 1342561,
     "last_gw_points": 33,
-    "last_gw_rank": 200065
+    "last_gw_rank": 200136
   },
   "gameweek": {
     "id": 18,
@@ -139,9 +139,9 @@
       "minutes": 1600,
       "total_points": 108,
       "form": "5.3",
-      "xg": "5.40",
-      "xa": "4.60",
-      "xgi": "10.00",
+      "xg": "5.56",
+      "xa": "4.74",
+      "xgi": "10.30",
       "selected_by_percent": "49.8"
     },
     {
@@ -182,7 +182,7 @@
       "xg": "4.93",
       "xa": "3.39",
       "xgi": "8.32",
-      "selected_by_percent": "28.1"
+      "selected_by_percent": "28.0"
     },
     {
       "id": 480,
@@ -242,7 +242,7 @@
       "xg": "6.28",
       "xa": "1.44",
       "xgi": "7.72",
-      "selected_by_percent": "20.5"
+      "selected_by_percent": "20.4"
     },
     {
       "id": 411,
@@ -1337,16 +1337,16 @@
             {
               "value": 3,
               "element": 138
-            },
-            {
-              "value": 2,
-              "element": 614
             }
           ],
           "h": [
             {
               "value": 2,
               "element": 401
+            },
+            {
+              "value": 1,
+              "element": 514
             }
           ]
         },
@@ -1354,11 +1354,11 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 36,
+              "value": 34,
               "element": 138
             },
             {
-              "value": 28,
+              "value": 26,
               "element": 614
             },
             {
@@ -1382,7 +1382,7 @@
               "element": 109
             },
             {
-              "value": 9,
+              "value": 10,
               "element": 115
             },
             {
@@ -1414,7 +1414,7 @@
               "element": 129
             },
             {
-              "value": 3,
+              "value": 1,
               "element": 130
             }
           ],
@@ -1444,12 +1444,12 @@
               "element": 112
             },
             {
-              "value": 11,
-              "element": 502
+              "value": 12,
+              "element": 522
             },
             {
-              "value": 10,
-              "element": 522
+              "value": 11,
+              "element": 502
             },
             {
               "value": 8,
@@ -1469,15 +1469,15 @@
             },
             {
               "value": 3,
+              "element": 519
+            },
+            {
+              "value": 3,
               "element": 526
             },
             {
               "value": 1,
               "element": 601
-            },
-            {
-              "value": -1,
-              "element": 519
             }
           ]
         },
@@ -1485,7 +1485,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 16,
+              "value": 15,
               "element": 614
             },
             {
@@ -1493,7 +1493,7 @@
               "element": 127
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 113
             },
             {
@@ -1529,21 +1529,21 @@
               "element": 129
             },
             {
-              "value": 2,
-              "element": 130
-            },
-            {
               "value": 1,
               "element": 119
             },
             {
               "value": 1,
               "element": 122
+            },
+            {
+              "value": 1,
+              "element": 130
             }
           ],
           "h": [
             {
-              "value": 13,
+              "value": 14,
               "element": 525
             },
             {
@@ -1559,12 +1559,8 @@
               "element": 503
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 502
-            },
-            {
-              "value": 5,
-              "element": 514
             },
             {
               "value": 5,
@@ -1576,11 +1572,15 @@
             },
             {
               "value": 4,
-              "element": 401
+              "element": 514
             },
             {
               "value": 4,
               "element": 519
+            },
+            {
+              "value": 3,
+              "element": 401
             },
             {
               "value": 3,
@@ -1780,6 +1780,10 @@
             },
             {
               "value": 18,
+              "element": 236
+            },
+            {
+              "value": 18,
               "element": 242
             },
             {
@@ -1787,11 +1791,7 @@
               "element": 239
             },
             {
-              "value": 16,
-              "element": 236
-            },
-            {
-              "value": 11,
+              "value": 12,
               "element": 243
             },
             {
@@ -1860,12 +1860,12 @@
               "element": 237
             },
             {
-              "value": 2,
-              "element": 389
+              "value": 3,
+              "element": 397
             },
             {
               "value": 2,
-              "element": 397
+              "element": 389
             }
           ],
           "h": [
@@ -3008,7 +3008,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2026-12-30T00:34:16.878Z",
+  "generated_at": "2026-12-30T07:52:41.755Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
