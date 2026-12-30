@@ -1,10 +1,10 @@
 {
   "source": "https://fantasy.premierleague.com/api/bootstrap-static/",
   "entry_id": 1169933,
-  "fetched_at_utc": "2026-12-30T06:04:37.997Z",
+  "fetched_at_utc": "2026-12-30T14:09:11.722Z",
   "gameweek": 19,
   "deadline_utc": "2027-01-01T18:30:00.000Z",
   "deadline_asia_dhaka": "2027-01-02, 00:30",
-  "minutes_until_deadline": 3625,
+  "minutes_until_deadline": 3140,
   "status": "verified_official"
 }
