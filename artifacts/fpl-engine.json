@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:41:56.524Z",
+  "generated_at": "2026-12-31T06:37:04.206Z",
   "captaincy": [
     {
       "id": 411,
@@ -27,7 +27,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-30T20:15:00Z"
       },
-      "score": 6.9,
+      "score": 6.82,
       "risk": "LOW",
       "rank": 2
     },
@@ -72,7 +72,7 @@
         "difficulty": 2,
         "kickoff": "2026-12-30T19:30:00Z"
       },
-      "score": 6.46,
+      "score": 6.48,
       "risk": "LOW",
       "rank": 5
     }
@@ -92,7 +92,7 @@
         "in": [
           "B.Fernandes"
         ],
-        "projected_edge": 3.03,
+        "projected_edge": 2.88,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -106,21 +106,6 @@
         ],
         "in": [
           "Barnes"
-        ],
-        "projected_edge": 2.77,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Tavernier"
-        ],
-        "in": [
-          "B.Fernandes"
         ],
         "projected_edge": 2.74,
         "affordable": "UNKNOWN",
@@ -150,9 +135,24 @@
           "Tavernier"
         ],
         "in": [
+          "B.Fernandes"
+        ],
+        "projected_edge": 2.59,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Tavernier"
+        ],
+        "in": [
           "Barnes"
         ],
-        "projected_edge": 2.48,
+        "projected_edge": 2.45,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -168,21 +168,6 @@
           "Bogle"
         ],
         "projected_edge": 2.38,
-        "affordable": "UNKNOWN",
-        "bank_after": "UNKNOWN",
-        "hit_cost": "UNKNOWN",
-        "confidence": "LOW",
-        "failure_mode": "projection/role regression"
-      },
-      {
-        "transfers": 1,
-        "out": [
-          "Gibbs-White"
-        ],
-        "in": [
-          "B.Fernandes"
-        ],
-        "projected_edge": 2.27,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -210,9 +195,9 @@
           "Gibbs-White"
         ],
         "in": [
-          "Barnes"
+          "B.Fernandes"
         ],
-        "projected_edge": 2.01,
+        "projected_edge": 2.03,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -243,6 +228,21 @@
           "Calvert-Lewin"
         ],
         "projected_edge": 1.9,
+        "affordable": "UNKNOWN",
+        "bank_after": "UNKNOWN",
+        "hit_cost": "UNKNOWN",
+        "confidence": "LOW",
+        "failure_mode": "projection/role regression"
+      },
+      {
+        "transfers": 1,
+        "out": [
+          "Gibbs-White"
+        ],
+        "in": [
+          "Barnes"
+        ],
+        "projected_edge": 1.89,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -287,7 +287,7 @@
         "in": [
           "Manzambi"
         ],
-        "projected_edge": 1.68,
+        "projected_edge": 1.67,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -347,7 +347,7 @@
         "in": [
           "Manzambi"
         ],
-        "projected_edge": 1.39,
+        "projected_edge": 1.38,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -377,7 +377,7 @@
         "in": [
           "B.Fernandes"
         ],
-        "projected_edge": 1.19,
+        "projected_edge": 1.11,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
