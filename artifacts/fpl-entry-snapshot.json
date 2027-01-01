@@ -11,9 +11,9 @@
     "name": "Redwan Ahmed",
     "team_name": "Team ChatGPT",
     "overall_points": 1120,
-    "overall_rank": 853119,
+    "overall_rank": 853122,
     "last_gw_points": 104,
-    "last_gw_rank": 27641
+    "last_gw_rank": 27642
   },
   "gameweek": {
     "id": 18,
@@ -62,7 +62,7 @@
       "xg": "0.00",
       "xa": "0.23",
       "xgi": "0.23",
-      "selected_by_percent": "29.1"
+      "selected_by_percent": "28.6"
     },
     {
       "id": 115,
@@ -82,7 +82,7 @@
       "xg": "4.04",
       "xa": "3.79",
       "xgi": "7.83",
-      "selected_by_percent": "56.8"
+      "selected_by_percent": "56.7"
     },
     {
       "id": 566,
@@ -122,7 +122,7 @@
       "xg": "1.22",
       "xa": "0.43",
       "xgi": "1.65",
-      "selected_by_percent": "17.6"
+      "selected_by_percent": "18.0"
     },
     {
       "id": 124,
@@ -142,7 +142,7 @@
       "xg": "5.56",
       "xa": "4.74",
       "xgi": "10.30",
-      "selected_by_percent": "49.2"
+      "selected_by_percent": "48.6"
     },
     {
       "id": 40,
@@ -162,7 +162,7 @@
       "xg": "4.19",
       "xa": "2.53",
       "xgi": "6.72",
-      "selected_by_percent": "44.8"
+      "selected_by_percent": "45.2"
     },
     {
       "id": 68,
@@ -182,7 +182,7 @@
       "xg": "4.97",
       "xa": "3.69",
       "xgi": "8.66",
-      "selected_by_percent": "23.5"
+      "selected_by_percent": "21.0"
     },
     {
       "id": 480,
@@ -202,7 +202,7 @@
       "xg": "6.34",
       "xa": "4.08",
       "xgi": "10.42",
-      "selected_by_percent": "12.9"
+      "selected_by_percent": "13.7"
     },
     {
       "id": 106,
@@ -222,7 +222,7 @@
       "xg": "7.84",
       "xa": "1.59",
       "xgi": "9.43",
-      "selected_by_percent": "13.5"
+      "selected_by_percent": "14.0"
     },
     {
       "id": 79,
@@ -242,7 +242,7 @@
       "xg": "6.96",
       "xa": "1.46",
       "xgi": "8.42",
-      "selected_by_percent": "17.5"
+      "selected_by_percent": "15.6"
     },
     {
       "id": 411,
@@ -262,7 +262,7 @@
       "xg": "13.61",
       "xa": "1.27",
       "xgi": "14.88",
-      "selected_by_percent": "78.8"
+      "selected_by_percent": "78.5"
     },
     {
       "id": 572,
@@ -282,7 +282,7 @@
       "xg": "0.00",
       "xa": "0.00",
       "xgi": "0.00",
-      "selected_by_percent": "15.3"
+      "selected_by_percent": "15.2"
     },
     {
       "id": 598,
@@ -302,7 +302,7 @@
       "xg": "1.02",
       "xa": "0.98",
       "xgi": "2.00",
-      "selected_by_percent": "2.1"
+      "selected_by_percent": "2.7"
     },
     {
       "id": 366,
@@ -322,7 +322,7 @@
       "xg": "4.16",
       "xa": "4.65",
       "xgi": "8.81",
-      "selected_by_percent": "37.8"
+      "selected_by_percent": "39.8"
     },
     {
       "id": 650,
@@ -1988,7 +1988,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2027-01-01T07:05:07.809Z",
+  "generated_at": "2027-01-01T17:31:58.796Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
