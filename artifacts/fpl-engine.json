@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:47:37.284Z",
+  "generated_at": "2027-01-02T06:36:22.180Z",
   "captaincy": [
     {
       "id": 411,
@@ -27,7 +27,7 @@
         "difficulty": 3,
         "kickoff": "2027-01-01T20:00:00Z"
       },
-      "score": 7.65,
+      "score": 7.63,
       "risk": "LOW",
       "rank": 2
     },
@@ -122,7 +122,7 @@
         "in": [
           "Bogle"
         ],
-        "projected_edge": 4.08,
+        "projected_edge": 4.07,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
@@ -242,7 +242,7 @@
         "in": [
           "Bogle"
         ],
-        "projected_edge": 3.08,
+        "projected_edge": 3.07,
         "affordable": "UNKNOWN",
         "bank_after": "UNKNOWN",
         "hit_cost": "UNKNOWN",
