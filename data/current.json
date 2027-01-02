@@ -13,7 +13,7 @@
     "overall_points": 1136,
     "overall_rank": 716712,
     "last_gw_points": 16,
-    "last_gw_rank": 356841
+    "last_gw_rank": 356852
   },
   "gameweek": {
     "id": 19,
@@ -23,11 +23,11 @@
     "current_official_event": 19
   },
   "gw_stats": {
-    "points": 0,
-    "total_points": 1120,
-    "overall_rank": 853118,
-    "rank": null,
-    "rank_sort": null,
+    "points": 16,
+    "total_points": 1136,
+    "overall_rank": 716712,
+    "rank": 356841,
+    "rank_sort": 386483,
     "event_transfers": 0,
     "event_transfers_cost": 0,
     "points_on_bench": 0,
@@ -153,7 +153,7 @@
       "multiplier": 2,
       "captain": true,
       "vice_captain": false,
-      "price": 8.1,
+      "price": 8.2,
       "status": "a",
       "news": "",
       "minutes": 1430,
@@ -219,10 +219,10 @@
       "minutes": 1635,
       "total_points": 103,
       "form": "7.7",
-      "xg": "12.39",
+      "xg": "12.29",
       "xa": "0.79",
-      "xgi": "13.18",
-      "selected_by_percent": "33.4"
+      "xgi": "13.08",
+      "selected_by_percent": "33.5"
     },
     {
       "id": 379,
@@ -643,13 +643,13 @@
     },
     {
       "event": 19,
-      "points": 0,
-      "total_points": 1120,
-      "rank": null,
-      "rank_sort": null,
-      "overall_rank": 853118,
-      "percentile_rank": null,
-      "overall_rank_percentage": null,
+      "points": 16,
+      "total_points": 1136,
+      "rank": 356841,
+      "rank_sort": 386483,
+      "overall_rank": 716712,
+      "percentile_rank": 5,
+      "overall_rank_percentage": "6",
       "bank": 2,
       "value": 1032,
       "event_transfers": 0,
@@ -1165,7 +1165,7 @@
           "identifier": "bonus",
           "a": [
             {
-              "value": 1,
+              "value": 2,
               "element": 243
             }
           ],
@@ -1184,20 +1184,16 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 31,
+              "value": 32,
               "element": 243
             },
             {
-              "value": 14,
+              "value": 16,
               "element": 239
             },
             {
               "value": 10,
               "element": 244
-            },
-            {
-              "value": 8,
-              "element": 226
             },
             {
               "value": 7,
@@ -1212,6 +1208,10 @@
               "element": 246
             },
             {
+              "value": 5,
+              "element": 226
+            },
+            {
               "value": 4,
               "element": 236
             },
@@ -1224,7 +1224,7 @@
               "element": 242
             },
             {
-              "value": 2,
+              "value": 1,
               "element": 209
             },
             {
@@ -1240,7 +1240,7 @@
               "element": 233
             },
             {
-              "value": -6,
+              "value": -5,
               "element": 230
             }
           ],
@@ -1262,7 +1262,7 @@
               "element": 345
             },
             {
-              "value": 20,
+              "value": 18,
               "element": 330
             },
             {
@@ -1340,11 +1340,11 @@
             },
             {
               "value": 4,
-              "element": 246
+              "element": 230
             },
             {
-              "value": 3,
-              "element": 230
+              "value": 4,
+              "element": 246
             },
             {
               "value": 3,
@@ -2553,7 +2553,7 @@
       "pulse_id": 0
     }
   ],
-  "generated_at": "2027-01-01T22:42:07.350Z",
+  "generated_at": "2027-01-02T03:25:32.557Z",
   "rules": {
     "latest_public_picks_are_authoritative": true,
     "confirmed_sales_override_stale_text": true,
